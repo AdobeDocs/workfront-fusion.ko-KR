@@ -1,9 +1,9 @@
 ---
 title: Adobe Workfront Fusion MCP 서버 도구
 description: Adobe Workfront Fusion MCP 서버가 AI 에이전트 플랫폼 및 Coworker에 노출하는 도구의 참조 목록
-source-git-commit: 1bfcdb6abe42eca27d2f3ae5a1a1d2cfd3901d33
+source-git-commit: daed5498e4830c7eb66e295081dfd486d3ef610b
 workflow-type: tm+mt
-source-wordcount: '1546'
+source-wordcount: '1632'
 ht-degree: 7%
 ---
 
@@ -22,6 +22,8 @@ Claude, ChatGPT, Copilot 또는 자체 에이전트의 사용자 정의 MCP 연�
 
 * **읽기**: 시나리오 나열 또는 실행 가져오기와 같이 아무 것도 변경하지 않고 정보를 검색합니다.
 * **쓰기**: 시나리오를 복제하거나 웹후크 큐를 지우는 것과 같은 Fusion 데이터를 만들거나, 변경하거나, 실행하거나, 삭제합니다.
+
+조직 소유자 및 관리자는 전체 조직에 대해 읽기 전용 도구 및 쓰기 도구를 허용하거나 비활성화할 수 있습니다. 비활성화된 도구는 도구 목록에 표시되지 않으며, 에이전트에서 해당 도구를 호출하면 Fusion에서 거부합니다. 이 설정은 공식 Fusion MCP 서버를 통해 수행되는 도구 호출만 제한합니다. 사용자가 Fusion 사용자 인터페이스, API 또는 다른 통합을 통해 수행하는 작업은 여전히 Fusion에서 각 사용자의 권한에 의해 제어됩니다. 자세한 내용은 [조직의 MCP 환경 설정 관리](/help/workfront-fusion/set-up-and-manage-workfront-fusion/use-fusion-mcp-server/configure-fusion-mcp-server.md#manage-mcp-preferences-for-your-organization)를 참조하십시오.
 
 ## 조직 도구
 
@@ -204,7 +206,7 @@ Claude, ChatGPT, Copilot 또는 자체 에이전트의 사용자 정의 MCP 연�
 | --- | --- | --- | --- |
 | 피드백 제출 | `fusion_feedback_submit` | 쓰기 | 피드백(버그, 잘못된 결과, 기능 요청, 칭찬 또는 기타)을 Fusion 팀에 보냅니다. |
 
-## 동료
+## Coworker
 
 이 문서의 모든 도구는 동일한 읽기/쓰기 설정 및 사용자의 권한에 따라 Coworker(독립 실행형 및 Fusion 오른쪽 레일)에서 모두 사용할 수 있습니다.
 

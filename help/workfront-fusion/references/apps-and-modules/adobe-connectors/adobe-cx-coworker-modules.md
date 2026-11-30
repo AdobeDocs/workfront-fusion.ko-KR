@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: dbe4560cea79834a0d967cbaf6b98772d8ee09ce
+source-git-commit: 8b2069549b54c6d5fe4f985688df4574da80cb1e
 workflow-type: tm+mt
-source-wordcount: '2153'
-ht-degree: 6%
+source-wordcount: '2447'
+ht-degree: 5%
 ---
 # Adobe CX Enterprise Coworker 모듈
 
@@ -138,6 +138,10 @@ Adobe CX Enterprise Coworker에 액세스할 수 있는 Adobe 계정이 있어�
    <td>[!UICONTROL 작업 ID]</td> 
    <td> <p><b>[!UICONTROL 프롬프트 실행]</b>에서 반환된 작업 ID를 매핑합니다. 반환한 대로 정확히 텍스트로 유지합니다.</p> </td> 
   </tr> 
+  <tr> 
+   <td>[!UICONTROL Workfront 인스턴스] <i>(선택 사항, 고급)</i></td> 
+   <td> <p>원래 <b>[!UICONTROL 프롬프트 실행]</b> 실행에서 사용한 것과 동일한 Workfront 인스턴스를 선택하거나 해당 실행의 <b>[!UICONTROL Workfront 인스턴스 URL]</b> 출력을 매핑하십시오.</p><p>자세한 내용은 이 문서에서 <a href="#workfront-instance">Workfront 인스턴스</a>를 참조하십시오.</p> </td> 
+  </tr> 
  </tbody> 
 </table>
 
@@ -158,6 +162,10 @@ Adobe CX Enterprise Coworker에 액세스할 수 있는 Adobe 계정이 있어�
   <tr> 
    <td>[!UICONTROL 사용자 프롬프트]</td> 
    <td> <p>지침을 입력합니다. 여러 줄을 사용하고 이전 모듈의 정보를 매핑할 수 있습니다.</p> </td> 
+  </tr> 
+  <tr> 
+   <td>[!UICONTROL Workfront 인스턴스] <i>(선택 사항, 고급)</i></td> 
+   <td> <p>Coworker에서 사용할 Workfront 인스턴스를 선택합니다. 동료의 기본 컨텍스트를 사용하려면 이 필드를 비워 둡니다.</p><p>자세한 내용은 이 문서에서 <a href="#workfront-instance">Workfront 인스턴스</a>를 참조하십시오.</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 완료 대기] <i>(선택 사항, 고급)</i></td> 
@@ -204,6 +212,18 @@ Adobe CX Enterprise Coworker에 액세스할 수 있는 Adobe 계정이 있어�
 * 제한, 재생된 요청, 로그인, 질문 및 기타 승인은 수동 검토가 필요합니다.
 
 
+#### Workfront 인스턴스
+
+**[!UICONTROL Workfront 인스턴스]** 필드를 사용하면 연결에 사용할 수 있는 프로덕션 또는 미리 보기 인스턴스를 포함하여 Coworker가 사용하는 Workfront 환경을 선택할 수 있습니다. 필드는 **[!UICONTROL 프롬프트 실행]** 및 **[!UICONTROL 실행 상태 가져오기]** 모두에서 선택적 고급 설정입니다.
+
+* **사용 가능한 인스턴스:** 선택한 연결의 Adobe 프로필에서 목록을 로드합니다. 각 레이블에는 인스턴스 이름과 제공된 경우 환경(미리보기, 프로덕션 또는 허브)이 표시됩니다.
+* **빈 필드:** 필드를 비워 두면 Coworker는 기본 컨텍스트를 사용합니다.
+* **매핑된 값:** 값을 매핑할 경우 경로, 쿼리 매개 변수 또는 뒤쪽 슬래시 없이 인스턴스의 정확한 HTTPS 원본을 사용하십시오.
+* **사용할 수 없는 인스턴스:** 잘못된 인스턴스 또는 연결에 더 이상 사용할 수 없는 인스턴스로 인해 모듈이 실패합니다. 모듈이 자동으로 다른 인스턴스로 전환되지 않습니다.
+
+작업 상태를 확인할 때 원래 **[!UICONTROL 프롬프트 실행]** 실행과 동일한 연결 및 동일한 Workfront 인스턴스를 사용합니다. **[!UICONTROL 프롬프트 실행]**&#x200B;의 **[!UICONTROL Workfront 인스턴스 URL]** 출력을 **[!UICONTROL 작업 ID]**&#x200B;와 함께 **[!UICONTROL 실행 상태 가져오기]**&#x200B;에 매핑합니다.
+
+
 ## 모듈 출력
 
 두 모듈 모두 오류 없이 완료되면 다음 정보를 반환합니다.
@@ -219,6 +239,10 @@ Adobe CX Enterprise Coworker에 액세스할 수 있는 Adobe 계정이 있어�
   <tr> 
    <td role="rowheader">[!UICONTROL 컨텍스트 ID]</td> 
    <td> <p>대화를 식별합니다. 그것은 대화를 계속하기 위한 입력이 아니다.</p><p>자세한 내용은 이 문서에서 <a href="#use-previous-answers">이전 답변 사용</a>을 참조하십시오.</p> </td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">[!UICONTROL Workfront 인스턴스 URL]</td> 
+   <td> <p>모듈이 사용한 Workfront 인스턴스의 URL입니다. <b>[!UICONTROL 실행 상태 가져오기]</b>에 매핑하여 동일한 인스턴스에 대해 작업을 확인합니다.</p><p>자세한 내용은 이 문서에서 <a href="#workfront-instance">Workfront 인스턴스</a>를 참조하십시오.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">[!UICONTROL 상태]</td> 
@@ -373,5 +397,3 @@ AI가 생성하는 표현은 다양할 수 있습니다. 정확성이 중요한 
   </tr> 
  </tbody> 
 </table>
-
-<!-- BECKY CHECK ME: Confirm the exact module and field labels in the UI (Run a Prompt, Get Execution Status, User prompt, Wait for completion, Include raw result, Task ID, and the output item names). Also confirm that the module is listed under "Adobe CX Enterprise Coworker" in the app picker. -->

@@ -10,9 +10,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 5168f8b0baae4201773899f418bdf0c8b5bf3ef1
+source-git-commit: 759bfd6f1cf59e597053db18c69f4aa724f60049
 workflow-type: tm+mt
-source-wordcount: '405'
+source-wordcount: '420'
 ht-degree: 0%
 ---
 # 시나리오에 AI 프롬프트 추가
@@ -46,7 +46,10 @@ MCP 에이전트 모듈을 사용하여 시나리오에 AI 프롬프트를 추�
 
 지침은 특정 서버에 대한 다음 문서를 참조하십시오.
 
+* [Adobe CX Enterprise Coworker 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-cx-coworker-modules.md).
 * [Adobe Experience Manager MCP 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/aem-mcp-modules.md).
+* [Adobe Firefly Creative 프로덕션 MCP 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-firefly-creative-production-mcp-modules.md).
+* [Adobe Fusion MCP 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-fusion-mcp-modules.md).
 * [Adobe Marketo Engage MCP 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-marketo-engage-mcp-module.md).
 * [Adobe Workfront MCP 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/workfront-mcp-modules.md).
 * [MCP 에이전트 모듈](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/model-context-protocol-mcp-connector.md).

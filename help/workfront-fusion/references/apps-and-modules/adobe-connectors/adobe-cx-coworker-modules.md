@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 6efe84af0487893a3c33ba2bf6e3db5200f25446
+source-git-commit: 8b2069549b54c6d5fe4f985688df4574da80cb1e
 workflow-type: tm+mt
-source-wordcount: '1974'
-ht-degree: 6%
+source-wordcount: '2447'
+ht-degree: 5%
 ---
 # Adobe CX Enterprise Coworker 모듈
 
@@ -24,8 +24,6 @@ Adobe Workfront Fusion의 Adobe CX Enterprise Coworker 커넥터를 사용하여
 * **[!UICONTROL 실행 상태 가져오기]**&#x200B;에서 이전에 시작한 요청을 확인합니다.
 
 ## 액세스 요구 사항
-
-<!-- BECKY CHECK ME: This table is copied from other Fusion connector articles. The source material does not list access requirements, but says you need an Adobe account that has access to Coworker. Confirm the requirements and whether Coworker needs its own license or entitlement. -->
 
 +++ 이 문서의 기능에 대한 액세스 요구 사항을 보려면 확장하십시오.
 
@@ -140,6 +138,10 @@ Adobe CX Enterprise Coworker에 액세스할 수 있는 Adobe 계정이 있어�
    <td>[!UICONTROL 작업 ID]</td> 
    <td> <p><b>[!UICONTROL 프롬프트 실행]</b>에서 반환된 작업 ID를 매핑합니다. 반환한 대로 정확히 텍스트로 유지합니다.</p> </td> 
   </tr> 
+  <tr> 
+   <td>[!UICONTROL Workfront 인스턴스] <i>(선택 사항, 고급)</i></td> 
+   <td> <p>원래 <b>[!UICONTROL 프롬프트 실행]</b> 실행에서 사용한 것과 동일한 Workfront 인스턴스를 선택하거나 해당 실행의 <b>[!UICONTROL Workfront 인스턴스 URL]</b> 출력을 매핑하십시오.</p><p>자세한 내용은 이 문서에서 <a href="#workfront-instance">Workfront 인스턴스</a>를 참조하십시오.</p> </td> 
+  </tr> 
  </tbody> 
 </table>
 
@@ -162,8 +164,16 @@ Adobe CX Enterprise Coworker에 액세스할 수 있는 Adobe 계정이 있어�
    <td> <p>지침을 입력합니다. 여러 줄을 사용하고 이전 모듈의 정보를 매핑할 수 있습니다.</p> </td> 
   </tr> 
   <tr> 
+   <td>[!UICONTROL Workfront 인스턴스] <i>(선택 사항, 고급)</i></td> 
+   <td> <p>Coworker에서 사용할 Workfront 인스턴스를 선택합니다. 동료의 기본 컨텍스트를 사용하려면 이 필드를 비워 둡니다.</p><p>자세한 내용은 이 문서에서 <a href="#workfront-instance">Workfront 인스턴스</a>를 참조하십시오.</p> </td> 
+  </tr> 
+  <tr> 
    <td>[!UICONTROL 완료 대기] <i>(선택 사항, 고급)</i></td> 
    <td> <p>이 옵션은 기본적으로 켜져 있습니다. 모듈이 작업이 완료되기를 기다리거나 주의가 필요한 경우 이 옵션을 활성화합니다. 초기 결과를 즉시 반환하려면 이 기능을 끕니다.</p><p>자세한 내용은 이 문서에서 <a href="#wait-for-completion">완료 대기</a>를 참조하십시오.</p> </td> 
+  </tr> 
+  <tr> 
+   <td>[!UICONTROL 모든 도구 작업 확인] <i>(선택 사항, 고급)</i></td> 
+   <td> <p>이 옵션은 기본적으로 꺼져 있습니다. 이 실행 중에 Coworker가 지원되는 도구 권한 요청을 자동으로 승인하도록 하려면 이 옵션을 활성화합니다. 도구는 데이터를 수정하거나 삭제할 수 있습니다.</p><p>자세한 내용은 이 문서에서 <a href="#confirm-all-tool-actions">모든 도구 동작 확인</a>을 참조하십시오.</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL 원시 결과 포함] <i>(선택 사항, 고급)</i></td> 
@@ -188,6 +198,31 @@ Adobe CX Enterprise Coworker에 액세스할 수 있는 Adobe 계정이 있어�
 
 더 이상 작업하지 않으려면 대기를 끄고 나중에 작업을 확인할 수 있도록 초기 **[!UICONTROL 작업 ID]**&#x200B;를 저장하세요. 시간 초과 후 메시지를 자동으로 다시 실행하지 마십시오. 첫 번째 요청이 이미 진행 중일 수 있으며 이를 반복하면 변경 사항이 중복될 수 있습니다.
 
+#### 모든 도구 작업 확인
+
+**[!UICONTROL 모든 도구 동작 확인]**&#x200B;이 켜져 있으면 모듈은 실행 중에 지원되는 도구 권한 요청, 최대 20개의 승인 라운드 및 100개의 도구 호출을 자동으로 승인합니다. 이 옵션은 기본적으로 꺼져 있습니다.
+
+>[!WARNING]
+>
+>도구는 데이터를 수정하거나 삭제할 수 있습니다. 이 옵션을 켜면 이 실행에 대해서만 동의하는 것입니다. 영구 권한 부여가 아닙니다.
+
+다음 조건이 적용됩니다.
+
+* 이 옵션을 사용하려면 **[!UICONTROL 완료 대기]** 및 호환되는 실시간 권한 스트림이 필요합니다.
+* 제한, 재생된 요청, 로그인, 질문 및 기타 승인은 수동 검토가 필요합니다.
+
+
+#### Workfront 인스턴스
+
+**[!UICONTROL Workfront 인스턴스]** 필드를 사용하면 연결에 사용할 수 있는 프로덕션 또는 미리 보기 인스턴스를 포함하여 Coworker가 사용하는 Workfront 환경을 선택할 수 있습니다. 필드는 **[!UICONTROL 프롬프트 실행]** 및 **[!UICONTROL 실행 상태 가져오기]** 모두에서 선택적 고급 설정입니다.
+
+* **사용 가능한 인스턴스:** 선택한 연결의 Adobe 프로필에서 목록을 로드합니다. 각 레이블에는 인스턴스 이름과 제공된 경우 환경(미리보기, 프로덕션 또는 허브)이 표시됩니다.
+* **빈 필드:** 필드를 비워 두면 Coworker는 기본 컨텍스트를 사용합니다.
+* **매핑된 값:** 값을 매핑할 경우 경로, 쿼리 매개 변수 또는 뒤쪽 슬래시 없이 인스턴스의 정확한 HTTPS 원본을 사용하십시오.
+* **사용할 수 없는 인스턴스:** 잘못된 인스턴스 또는 연결에 더 이상 사용할 수 없는 인스턴스로 인해 모듈이 실패합니다. 모듈이 자동으로 다른 인스턴스로 전환되지 않습니다.
+
+작업 상태를 확인할 때 원래 **[!UICONTROL 프롬프트 실행]** 실행과 동일한 연결 및 동일한 Workfront 인스턴스를 사용합니다. **[!UICONTROL 프롬프트 실행]**&#x200B;의 **[!UICONTROL Workfront 인스턴스 URL]** 출력을 **[!UICONTROL 작업 ID]**&#x200B;와 함께 **[!UICONTROL 실행 상태 가져오기]**&#x200B;에 매핑합니다.
+
 
 ## 모듈 출력
 
@@ -204,6 +239,10 @@ Adobe CX Enterprise Coworker에 액세스할 수 있는 Adobe 계정이 있어�
   <tr> 
    <td role="rowheader">[!UICONTROL 컨텍스트 ID]</td> 
    <td> <p>대화를 식별합니다. 그것은 대화를 계속하기 위한 입력이 아니다.</p><p>자세한 내용은 이 문서에서 <a href="#use-previous-answers">이전 답변 사용</a>을 참조하십시오.</p> </td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">[!UICONTROL Workfront 인스턴스 URL]</td> 
+   <td> <p>모듈이 사용한 Workfront 인스턴스의 URL입니다. <b>[!UICONTROL 실행 상태 가져오기]</b>에 매핑하여 동일한 인스턴스에 대해 작업을 확인합니다.</p><p>자세한 내용은 이 문서에서 <a href="#workfront-instance">Workfront 인스턴스</a>를 참조하십시오.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">[!UICONTROL 상태]</td> 
@@ -238,7 +277,7 @@ Adobe CX Enterprise Coworker에 액세스할 수 있는 Adobe 계정이 있어�
 
 계속하기 전에 동료에게 추가 정보나 승인이 필요할 수 있습니다. 이 경우 **[!UICONTROL 주의가 필요합니다]**&#x200B;은(는) true이고 **[!UICONTROL 완료됨]**&#x200B;은(는) false입니다. 완료된 작업으로 처리하는 대신 결과를 사람에게 전달합니다.
 
-이러한 모듈은 후속 질문에 답변하거나 귀하를 대신하여 작업을 승인할 수 없습니다. **[!UICONTROL 실행 상태 가져오기]**&#x200B;에서 작업의 상태가 변경되었는지 확인할 수 있지만 입력 또는 권한 부여에 대한 요청이 확인되지 않습니다.
+**[!UICONTROL 모든 도구 동작 확인]**&#x200B;에서 자동으로 승인하는 지원되는 도구 권한 요청을 제외하고 이러한 모듈은 후속 질문에 답변하거나 사용자를 대신하여 작업을 승인할 수 없습니다. **[!UICONTROL 실행 상태 가져오기]**&#x200B;에서 작업의 상태가 변경되었는지 확인할 수 있지만 입력 또는 권한 부여에 대한 요청이 확인되지 않습니다.
 
 ### 이전 답변 사용
 
@@ -318,6 +357,7 @@ AI가 생성하는 표현은 다양할 수 있습니다. 정확성이 중요한 
 * 이러한 모듈은 개별 도구를 제한하는 방법을 제공하지 않습니다. &quot;아무것도 변경하지 마십시오&quot;와 같은 지침은 의도를 설명하지만 강제 읽기 전용 모드가 아닙니다.
 * 사용 가능한 도구 및 기술은 계정에 따라 다릅니다. 커넥터는 기술 선택기를 제공하지 않으며 여정 만들기 또는 프로젝트 업데이트와 같은 특정 작업을 보장하지 않습니다. 승인이 필요한 요청은 자동으로 완료된다고 가정하지 마십시오.
 * 커넥터가 시작되고 Coworker 요청을 확인합니다. 프로젝트 변경을 모니터링하거나 다른 애플리케이션에 대한 답변을 자동으로 저장하지 않습니다. 필요에 따라 적절한 트리거, 스토리지 및 후속 모듈을 시나리오에 추가합니다.
+* 신뢰할 수 있는 프롬프트에 대해서만 **[!UICONTROL 모든 도구 동작 확인]**&#x200B;을 켭니다. 이 옵션이 켜지면 Coworker는 지원되는 도구 권한 요청을 자동으로 승인하며 도구는 데이터를 수정하거나 삭제할 수 있습니다.
 * AI가 생성한 답변은 불완전하거나 부정확할 수 있습니다. 중요한 결과를 사용하여 변경 또는 결정을 내리기 전에 유효성을 검사하십시오.
 * 커넥터는 실패한 요청을 자동으로 다시 시도하지 않습니다. 시나리오의 오류 처리가 결과가 불확실한 프롬프트를 반복하지 않도록 하십시오.
 
@@ -357,5 +397,3 @@ AI가 생성하는 표현은 다양할 수 있습니다. 정확성이 중요한 
   </tr> 
  </tbody> 
 </table>
-
-<!-- BECKY CHECK ME: Confirm the exact module and field labels in the UI (Run a Prompt, Get Execution Status, User prompt, Wait for completion, Include raw result, Task ID, and the output item names). Also confirm that the module is listed under "Adobe CX Enterprise Coworker" in the app picker. -->

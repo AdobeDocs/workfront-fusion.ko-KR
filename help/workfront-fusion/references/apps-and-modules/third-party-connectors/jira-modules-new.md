@@ -14,9 +14,9 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 818b14eb26bab6d81f95daf1c8c7ee831402c879
+source-git-commit: d0ff8957e8fa6f1871debc7da17255f206918251
 workflow-type: tm+mt
-source-wordcount: '2675'
+source-wordcount: '2703'
 ht-degree: 22%
 ---
 # Jira 모듈
@@ -187,6 +187,7 @@ Jira에 대한 기본 연결 만들기는 Jira Cloud에 대한 연결을 만드�
 >[!IMPORTANT]
 >
 > Jira Cloud에 대한 기본 연결을 만들려면 Jira API 토큰이 있어야 합니다.
+>Jira 토큰 **must**&#x200B;에 적어도 `read:jira-user` 범위가 있어야 연결을 만들 수 있습니다.
 >Jira API 토큰을 가져오는 방법에 대한 지침은 Atlassian 설명서의 [Atlassian 계정에 대한 API 토큰 관리](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account)를 참조하십시오.
 
 
@@ -302,6 +303,11 @@ PAT를 사용하려면 `jira-config.properties` 파일의 `jira/bin/WEB-INF/clas
 ### Jira에 대한 서비스 계정 API 토큰 연결 만들기
 
 API 토큰으로 인증하는 Jira 서비스 계정에 대해 이 옵션을 사용합니다. **연결 유형** 필드에서 **서비스 계정 API 토큰**&#x200B;을 선택합니다.
+
+>[!IMPORTANT]
+>
+>Jira 토큰 **must**&#x200B;에 적어도 `read:jira-user` 범위가 있어야 연결을 만들 수 있습니다.
+
 
 1. Jira 모듈에서 **연결** 필드 옆에 있는 **추가**&#x200B;를 클릭합니다.
 1. **연결 유형** 필드에서 **서비스 계정 API 토큰**&#x200B;을 선택합니다.

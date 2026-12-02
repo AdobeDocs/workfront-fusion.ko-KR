@@ -178,19 +178,19 @@ Workfront Fusion은 OAuth 클라이언트 등록 및 토큰 관리를 처리합�
  <col> 
  <tbody> 
   <tr> 
-   <td>[[!UICONTROL 응답]](<code>data.response</code>)</td> 
+   <td>[!UICONTROL 응답](<code>data.response</code>)</td> 
    <td> <p>최종 텍스트 응답. 콘텐츠는 프롬프트 및 도구 결과에 따라 다릅니다. URL 또는 구조화된 JSON은 아닙니다.</p> </td> 
   </tr> 
   <tr> 
-   <td>[[!UICONTROL 감사 추적]](<code>data.auditTrail</code>)</td> 
+   <td>[!UICONTROL 감사 추적](<code>data.auditTrail</code>)</td> 
    <td> <p>프롬프트 처리 방법 및 도구 호출(인수, 결과, 타이밍 및 성공 정보 등)에 대한 세부 정보. 조직의 데이터 처리 요구 사항에 따라 이러한 세부 정보를 처리합니다.</p> </td> 
   </tr> 
   <tr> 
-   <td>[[!UICONTROL 요약]](<code>data.summary</code>)</td> 
+   <td>[!UICONTROL 요약](<code>data.summary</code>)</td> 
    <td> <p>도구 호출 수, 처리 시간 및 실행 상태입니다. <code>partial_success</code> 결과를 포함하여 응답 및 감사 추적과 함께 요약을 검토합니다.</p> </td> 
   </tr> 
   <tr> 
-   <td>[[!UICONTROL LLM 사용]](<code>data.usage</code>)</td> 
+   <td>[!UICONTROL LLM 사용](<code>data.usage</code>)</td> 
    <td> <p>선택 사항입니다. 관찰된 LLM 응답의 총 토큰 사용량입니다. Fusion에서 확인할 수 없는 Firefly 서버 내의 공급자 청구, Firefly 크레딧 사용량 또는 LLM 활동이 아닙니다.</p> </td> 
   </tr> 
  </tbody> 

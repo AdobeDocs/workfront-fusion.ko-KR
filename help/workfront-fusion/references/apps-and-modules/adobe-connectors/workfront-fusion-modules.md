@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 06b6c3b3a37d2b66eae61951ffc0aaf558d1b180
+source-git-commit: 402f620bfda24f5fbda4d53a4e00e9d3cc3d2d70
 workflow-type: tm+mt
-source-wordcount: '1806'
-ht-degree: 17%
+source-wordcount: '1843'
+ht-degree: 16%
 ---
 # Workfront Fusion 모듈
 
@@ -120,7 +120,7 @@ Workfront Fusion 모듈을 구성하면 Workfront Fusion에 아래 나열된 필
   </tr> 
   <tr> 
    <td role="rowheader">시청</td> 
-   <td>모듈에서 조사할 변경 유형을 선택합니다.</td> 
+   <td><p>모듈에서 조사할 변경 사항 유형을 선택합니다.</p><ul><li><b>새 레코드만</b>: 레코드를 만들 때 시나리오를 시작합니다.</li><li><b>업데이트된 레코드만</b>: 기존 레코드가 업데이트되면 시나리오를 시작합니다.</li><li><b>새 레코드와 업데이트된 레코드</b>: 레코드가 만들어지거나 업데이트되면 시나리오를 시작합니다.</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader">레코드 유형</td> 

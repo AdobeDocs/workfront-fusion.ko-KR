@@ -1,13 +1,15 @@
 ---
 name: fusion-doc-request
 description: 에서 Fusion 설명서 요청을 처리합니다. #fusion-documentation Slack template - update the relevant Fusion docs article(s) in this repo, then create a matching task in the Product Documentation Workfront project with the feature description and a formatted release note filled in on the custom form. Use when the user shares a Slack documentation-request thread/message for a Fusion feature, or says something like "please update and create a task" for one.
-source-git-commit: 17a2d521197e676e41b4b899f7be142430a18c2f
+source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
 workflow-type: tm+mt
-source-wordcount: '1704'
+source-wordcount: '1927'
 ht-degree: 0%
 ---
 
 # Fusion 설명서 요청
+
+스킬이 아닌 명령(`.claude/commands/fusion-doc-request.md`)입니다. 사용자가 가리키면 이 파일을 읽고 직접 팔로우합니다.
 
 `#fusion-documentation` Slack 채널에 게시되는 반복되는 &quot;{person}의 새 설명서 요청&quot; 패턴을 처리합니다. 요청을 읽고 문서를 업데이트한 다음 이 종류의 모든 이전 요청에 사용된 동일한 Workfront 사용자 정의 양식에 대해 추적 작업을 만듭니다.
 
@@ -31,6 +33,8 @@ Slack 링크가 지정된 경우 URL에서 `channel_id` 및 `message_ts`을(를)
 
 요청이 전체 사양이 있는 Confluence Wiki 페이지로 링크되는 경우 설명서를 작성하기 전에 해당 페이지(`get_wiki_content`)를 가져오십시오. 기술 세부 사항(정확한 필드 이름, 단계, UI 레이블)에 Slack 요약만 의존하지 말고, 하나가 연결되어 있을 때 위키 사양에서 가져옵니다.
 
+요청에서 기능이 다른 기존 기능과 동일한 방식으로 작동하거나 다음과 같이 문서화되어야 하는 경우(예: &quot;Azure DevOps 및 SharePoint에 대한 Application API 연결과 동일&quot;) 분기의 해당 형제 문서를 읽고 해당 분기에 대한 새 설명서를 모델링하십시오. 이 경우 위키로 이동하지 마십시오. 위키 커넥터를 사용할 수 없습니다(401).
+
 대신 요청이 신뢰할 수 있는 사양이 아닌 비 Confluence 보조 소스(예: Experience League 커뮤니티 게시물, 지원 문서, AI 생성 요약)로 연결되는 경우 이를 사용하여 Slack 텍스트에 없는 기술적인 세부 사항을 채울 수 있지만 Slack 요청 자체보다 낮은 신뢰도로 처리할 수 있습니다. Slack 텍스트(동일한 단추/필드의 다른 이름, Slack에서 전혀 언급되지 않은 세부 사항)와 충돌하거나 이 텍스트를 추가하는 경우 자동으로 선택하지 마십시오. Slack 요청의 구문을 기본 소스로 사용하여 문서를 작성하고 3단계의 지침에 따라 HTML 주석(예: `<!-- BECKY CHECK ME: Slack calls this "Activate," but the linked community post calls it "Reactivate" - confirm against the live UI. -->`)으로 인라인으로 불일치를 플래그를 지정합니다.
 
 ## 2단계: 요청에 대한 분기 만들기
@@ -41,9 +45,9 @@ Slack 링크가 지정된 경우 URL에서 `channel_id` 및 `message_ts`을(를)
 
 **기능 제목**&#x200B;에서 파생된 `becky-{short-kebab-case-description}` 분기의 이름을 지정합니다. 첫 번째 단어는 `becky`이어야 하며 이 리포지토리의 기존 분기 규칙(예: `becky-webhook-update`, `becky-storage-beta-sos`)과 일치해야 합니다. 짧게 유지하십시오. 전체 제목 축어가 아닌 몇 단어입니다.
 
-작업 트리가 깨끗하지 않은 경우(관련 없는 작업에서 커밋되지 않은 변경) 트리 위로 분기하지 말고 중지한 후 사용자에게 알립니다.
+작업 트리가 깨끗하지 않은 경우(관련 없는 작업에서 커밋되지 않은 변경) 트리 위로 분기하지 말고 중지한 후 사용자에게 알립니다. Windows에서는 줄 끝 차이점을 통해 거의 모든 파일이 `git status`에서 수정된 것처럼 보일 수 있습니다. 트리가 깨끗하지 않은지 결정하기 전에 `git diff --ignore-cr-at-eol --stat`(으)로 실제 변경 내용을 확인하고 줄 끝 노이즈를 관련 없는 작업으로 간주하지 마십시오.
 
-이 스킬은 분기를 만들고 커밋하지만 분기를 푸시하거나 가져오기 요청을 열지 않습니다. 사용자가 별도로 요청하지 않는 한 사용자에게 맡깁니다.
+이 스킬은 가져오기 요청을 커밋, 푸시 또는 열지 않습니다. 사용자가 변경 사항을 검토하고 모든 작업을 직접 수행합니다.
 
 ## 3단계: 설명서 업데이트
 
@@ -55,7 +59,9 @@ Slack 링크가 지정된 경우 URL에서 `channel_id` 및 `message_ts`을(를)
   - 제품 영역의 마스터 탐색 파일(예: `help/workfront-fusion/TOC.md`) - 이는 실제로 게시된 탐색 트리를 구동하는 것입니다.
   - 이러한 종류의 문서에 연결되는 모든 콘텐츠 내 하위 인덱스/랜딩 페이지(예: 새 커넥터 모듈 페이지의 경우 `apps-and-modules-toc.md`).
     두 항목을 모두 명시적으로 확인하고 새 항목이 각 파일에서 가장 가까운 형제 문서와 동일한 중첩 수준에서 동일한 목록에 있는지 확인합니다. 다른 항목 위에 항목을 추가한다고 가정하지 마십시오.
-* 분기에서 문서 변경 내용을 커밋하지 않은 상태로 둡니다. 이 스킬의 일부로 `git commit`(또는 `git add`)을(를) 실행하지 마십시오. 사용자가 변경 내용을 검토한 후 준비가 되면 커밋합니다. 사용자가 명시적으로 요청해야 하는 경우에만 커밋하십시오.
+* 분기에서 문서 변경 내용을 커밋하지 않은 상태로 둡니다. 작업 중간에 &quot;완료&quot;하도록 요청하더라도 `git commit` 또는 `git add`을(를) 실행하지 마십시오. 사용자가 변경 내용을 검토한 후 커밋합니다.
+* 이 저장소의 기존 문서는 CRLF 라인 엔딩을 사용합니다. 하나를 편집할 때 CRLF를 유지합니다. `Edit` 도구가 CRLF 파일의 여러 줄 텍스트를 일치시키지 못할 수 있으므로 스크립트를 사용하여 변경(예: Python, 바이트 읽기 및 쓰기, `\n`을(를) `\r\n`(으)로 변환)하고 나중에 `git diff --ignore-cr-at-eol --stat`(으)로 의도한 줄만 변경되었는지 확인하십시오.
+* 사용자가 연결 대화 상자와 같은 UI의 스크린샷을 공유하는 경우 이를 사용하여 정확한 레이블과 필드를 확인하고 열려 있는 `BECKY CHECK ME` 플래그를 확인합니다. 그것은 참고 자료일 뿐이며 기사 안에 들어가지 않는다.
 
 ## 4단계: Workfront 작업 만들기
 
@@ -92,6 +98,8 @@ Slack 링크가 지정된 경우 URL에서 `channel_id` 및 `message_ts`을(를)
 1. 기능 제목, 예상 릴리스 날짜, 발표 필요, 요청의 한 줄 요약, 전체 요청 텍스트가 작업에 대한 첫 번째 댓글로 게시된다는 메모, 그리고 Slack 스레드 링크와 같이 짧은 `description`(으)로 먼저 작업을 만듭니다.
 1. 그런 다음 `comment-stream_create_comment`(`objectCode` `task`, 새 작업의 ID `objectID`)을(를) 통해 새로 만든 작업에 대한 댓글로 완전한 축어 Slack 메시지 텍스트(모든 템플릿 필드, 패러프레이즈가 아님)를 게시합니다. 이 도구에는 비슷한 길이 제한이 없습니다. `content`(일반 텍스트)과 `contentHTML`(맨 `<p>` 태그뿐만 아니라 제목/목록으로 구조화됨)을 모두 포함합니다.
 
+`DE:Release notes` 필드에 대한 릴리스 노트 단어: &quot;To {benefit}, We&#39;ve {change}&quot; 형식의 사용자 이점을 사용하여 설명을 시작합니다. 예를 들어 &quot;어떤 사람이 회사를 퇴사할 때 통합이 손상되지 않도록 하기 위해 ...을 추가했습니다.&quot;
+
 `DE:Release notes` 필드에 대한 릴리스 노트 형식입니다. `***FUSION***`을(를) 첫 줄로 시작하여 빈 줄로 만든 다음 제목을 입력하면 Fusion에 속하는 것으로 메모가 표시됩니다(핵심 Workfront과 반대).
 
 ```markdown
@@ -110,7 +118,7 @@ For more information, see [{Article title}](/help/workfront-fusion/{path-to-arti
 
 명확하게 보고:
 
-* 생성한 분기(2단계별로 로컬로 커밋되고 푸시되지 않으며 열린 가져오기 요청이 없음).
+* 작업한 분기(2단계별로 끌어오기 요청으로 커밋되거나 푸시되거나 열린 분기가 없음).
 * 변경한 문서 파일과 추가한 내용
 * 변경된 문서가 작업의 `Articles to update` 필드에 나열되어 있습니다.
 * 작업의 `Documentation Branch` 필드에 입력한 분기 이름입니다.

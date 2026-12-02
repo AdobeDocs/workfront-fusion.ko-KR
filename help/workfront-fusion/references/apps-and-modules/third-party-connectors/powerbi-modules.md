@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
 workflow-type: tm+mt
-source-wordcount: '2614'
-ht-degree: 19%
+source-wordcount: '3277'
+ht-degree: 16%
 ---
 # [!DNL Power BI]개 모듈
 
@@ -90,6 +90,122 @@ Microsoft Power BI 커넥터는 다음을 사용합니다.
   </tr>
  </tbody> 
  </table>
+
+## [!DNL Power BI]를 Workfront Fusion에 연결 {#connect-power-bi-to-workfront-fusion}
+
+* [개인 계정을 사용하여 Power BI을 Workfront Fusion에 연결](#connect-power-bi-to-workfront-fusion-using-a-personal-account)
+* [서비스 주체를 사용하여 Power BI을 Workfront Fusion에 연결](#connect-power-bi-to-workfront-fusion-using-a-service-principal)
+
+### 개인 계정을 사용하여 Power BI을 Workfront Fusion에 연결
+
+개인 계정으로 [!DNL Power BI] 계정을 Workfront Fusion에 연결하는 방법에 대한 지침은 [Adobe Workfront Fusion 연결 만들기 - 기본 지침](/help/workfront-fusion/create-scenarios/connect-to-apps/connect-to-fusion-general.md)을 참조하십시오.
+
+### 서비스 주체를 사용하여 Power BI을 Workfront Fusion에 연결
+
+개인 계정 대신 서비스 주체(애플리케이션 API 연결)를 사용하는 연결을 만들 수 있습니다. 이 기능은 연결을 특정 사용자가 아닌 응용 프로그램 또는 서비스 ID로 실행하려는 경우에 유용합니다. 이 기능은 예를 들어 해당 사용자가 회사를 퇴사하거나 암호를 변경하는 경우 통합이 중단되지 않도록 유용할 수 있습니다.
+
++++ 를 확장하여 서비스 주체를 사용하여 Power BI을 Adobe Workfront Fusion에 연결하는 방법에 대한 지침을 봅니다.
+
+>[!IMPORTANT]
+>
+>이 연결 유형은 [앱](#apps) 범주의 모듈을 제외한 모든 [!DNL Power BI] 모듈에서 사용할 수 있습니다. 앱 모듈은 서비스 주체 인증을 지원하지 않습니다. 이를 사용하려면 개인 계정에 대한 연결을 만드십시오.
+
+* [서비스 주체를 사용하여 Power BI을 Workfront Fusion에 연결하기 위한 사전 요구 사항](#prerequisites-to-connecting-power-bi-to-workfront-fusion-using-a-service-principal)
+* [Microsoft Entra ID에서 앱 등록 만들기](#create-the-app-registration-in-microsoft-entra-id-service-principal)
+* [클라이언트 암호 만들기](#create-a-client-secret-service-principal)
+* [연결 세부 정보 수집](#collect-your-connection-details-service-principal)
+* [서비스 주체에게 Power BI에 대한 액세스 권한 부여](#give-the-service-principal-access-to-power-bi)
+* [연결 만들기](#create-the-connection-service-principal)
+
+#### 서비스 주체를 사용하여 Power BI을 Workfront Fusion에 연결하기 위한 사전 요구 사항
+
+이 연결을 만들려면 다음이 필요합니다.
+
+* **전역 관리자** 또는 **응용 프로그램 관리자**&#x200B;가 앱을 등록하기 위해 Microsoft Entra ID에 액세스합니다. 이 액세스 권한이 없는 경우 IT 또는 ID 팀의 사용자에게 해당 단계를 완료하도록 요청하십시오.
+* 서비스 주체에게 Power BI 콘텐츠에 대한 액세스 권한을 제공하기 위해 Power BI에 대한 관리자 액세스 권한. 이 사용자는 Microsoft Entra ID를 관리하는 사용자와 다른 경우가 많습니다.
+
+#### Microsoft Entra ID(서비스 주체)에서 앱 등록을 만듭니다. {#create-the-app-registration-in-microsoft-entra-id-service-principal}
+
+1. [!DNL Microsoft Entra] 관리 센터에 로그인합니다.
+1. **[!UICONTROL 앱 등록]** > **[!UICONTROL 새 등록]**(으)로 이동합니다.
+1. 앱에 인식할 수 있는 명확한 이름을 지정합니다. 예: `Workfront Fusion Power BI Integration`.
+1. **[!UICONTROL 리디렉션 URI]**&#x200B;을 비워 둡니다. 이 연결에는 브라우저를 통해 로그인하는 사용자가 포함되지 않습니다.
+1. **[!UICONTROL 등록]**&#x200B;을 선택하세요.
+1. [클라이언트 암호를 만드세요](#create-a-client-secret-service-principal).
+
+#### 클라이언트 암호 만들기 {#create-a-client-secret-service-principal}
+
+1. 새 앱 등록에서 **[!UICONTROL 인증서 및 암호]**(으)로 이동합니다.
+1. **[!UICONTROL 새 클라이언트 암호]**&#x200B;를 선택하고 설명을 추가한 다음 만료 기간을 선택하십시오.
+1. **[!UICONTROL 추가]**&#x200B;를 선택합니다.
+1. 암호의 **[!UICONTROL 값]**&#x200B;을(를) 즉시 복사합니다. 한 번만 표시됩니다. 복사하기 전에 다른 곳으로 이동하면 새 파일을 만들어야 합니다.
+1. [연결 세부 정보 수집](#collect-your-connection-details-service-principal)을 계속합니다.
+
+#### 연결 세부 정보 수집(서비스 주체) {#collect-your-connection-details-service-principal}
+
+1. 앱 등록의 **[!UICONTROL 개요]** 페이지에서 다음 값을 참고하십시오. 모듈에서 연결을 만들 때 이를 입력합니다.
+
+   <table style="table-layout:auto">
+    <col>
+    <col>
+    <tbody>
+     <tr>
+      <td role="rowheader">[!UICONTROL 테넌트 ID]</td>
+      <td>개요 페이지에서 <b>디렉터리(테넌트) ID</b> 레이블이 지정되었습니다.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL 클라이언트 ID]</td>
+      <td>개요 페이지에서 <b>응용 프로그램(클라이언트) ID</b> 레이블이 지정되었습니다.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL 클라이언트 암호]</td>
+      <td><a href="#create-a-client-secret-service-principal" class="MCXref xref">클라이언트 암호 만들기</a>에서 복사한 값입니다.</td>
+     </tr>
+    </tbody>
+   </table>
+
+1. [Power BI에 대한 서비스 사용자 액세스 권한을 부여](#give-the-service-principal-access-to-power-bi)합니다.
+
+#### 서비스 주체에게 Power BI에 대한 액세스 권한 부여
+
+Microsoft Entra ID에서 앱을 등록하면 해당 ID만 생성됩니다. 아직 앱에 [!DNL Power BI] 데이터에 대한 액세스 권한을 부여하지 않습니다. [!DNL Power BI]에서 해당 액세스 권한을 부여합니다.
+
+자세한 내용은 Power BI 설명서를 참조하십시오.
+
+#### 연결 만들기 {#create-the-connection-service-principal}
+
+1. [!DNL Power BI] 모듈에서 [!UICONTROL 연결] 필드 옆의 **[!UICONTROL 추가]**&#x200B;를 클릭하여 **[!UICONTROL 연결 만들기]** 상자를 엽니다.
+1. [!UICONTROL 연결 유형] 필드에서 **[!UICONTROL Microsoft Power BI(응용 프로그램 API)]**&#x200B;을(를) 선택합니다.
+1. 다음 필드를 채웁니다.
+
+   <table style="table-layout:auto">
+    <col>
+    <col>
+    <tbody>
+     <tr>
+      <td role="rowheader">[!UICONTROL 연결 이름]</td>
+      <td>생성 중인 연결의 이름을 입력합니다.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL 테넌트 ID]</td>
+      <td>앱 등록의 개요 페이지에서 <b>디렉터리(테넌트) ID</b>를 입력합니다.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL 클라이언트 ID]</td>
+      <td>앱 등록의 개요 페이지에서 <b>응용 프로그램(클라이언트) ID</b>을(를) 입력하십시오.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL 클라이언트 암호]</td>
+      <td><a href="#create-a-client-secret-service-principal" class="MCXref xref">클라이언트 암호 만들기</a>에서 복사한 클라이언트 암호 값을 입력하십시오.</td>
+     </tr>
+    </tbody>
+   </table>
+
+1. 연결을 저장하고 모듈로 돌아가려면 **[!UICONTROL 계속]**&#x200B;을 클릭합니다.
+
+   모든 것이 올바르게 설정되면 연결이 성공적으로 검증됩니다.
+
++++
 
 ## [!DNL Power BI] 모듈 및 해당 필드
 
@@ -799,6 +915,10 @@ Microsoft Power BI 커넥터는 다음을 사용합니다.
 </table>
 
 ### 앱
+
+>[!NOTE]
+>
+>앱 모듈은 서비스 사용자 연결 유형을 지원하지 않습니다. 자세한 내용은 [서비스 주체를 사용하여 Power BI을 Workfront Fusion에 연결](#connect-power-bi-to-workfront-fusion-using-a-service-principal)을 참조하십시오.
 
 * [앱 가져오기](#get-an-app)
 * [앱의 대시보드 가져오기](#get-an-apps-dashboard)

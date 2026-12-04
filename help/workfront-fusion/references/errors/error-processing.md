@@ -17,9 +17,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '1227'
+source-wordcount: '1228'
 ht-degree: 8%
 ---
 # 오류 유형
@@ -71,7 +71,7 @@ Adobe Workfront Fusion은 몇 가지 기본 오류 유형을 구별합니다. �
     불완전한 실행에 대한 자세한 내용은 [불완전한 실행 보기 및 해결](/help/workfront-fusion/manage-scenarios/view-and-resolve-incomplete-executions.md)을 참조하십시오.
   * 이 옵션이 비활성화되면 오류 발생 후 롤백 단계가 발생하여 시나리오 실행이 종료됩니다. 그런 다음 Workfront Fusion은 시간 간격을 늘려 시나리오를 다시 실행하려고 반복적으로 시도합니다. 모든 시도가 실패하면 Workfront Fusion은 시나리오를 비활성화합니다.
 
-  불완전 실행 저장 허용 설정에 대한 자세한 내용은 시나리오 설정 구성 문서에서 [불완전 실행 저장 허용](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions)을 참조하십시오.
+  불완전 실행 저장 허용 설정에 대한 자세한 내용은 시나리오 설정 구성 문서에서 [불완전 실행 저장 허용](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions)을 참조하십시오.
 
 ### 시간 간격 늘리기
 

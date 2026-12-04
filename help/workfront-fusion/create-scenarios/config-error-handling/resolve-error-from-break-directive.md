@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 850372a59529141a31a1a55035c55a3e506e69fb
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '516'
+source-wordcount: '517'
 ht-degree: 20%
 ---
 # Break 지시문에 의해 처리된 오류 해결
@@ -82,4 +82,4 @@ Break 지시문에 의해 오류가 처리되면 미완료 실행 폴더에 레�
 
 ## 리소스
 
-자세한 내용은 시나리오 설정 구성 문서에서 [불완전한 실행 저장 허용](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions)을 참조하십시오.
+자세한 내용은 시나리오 설정 구성 문서에서 [불완전한 실행 저장 허용](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions)을 참조하십시오.

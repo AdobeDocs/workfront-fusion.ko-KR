@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 21dd35cc2e766e508763ad8cc784803d9b6a4f8f
 workflow-type: tm+mt
-source-wordcount: '3825'
-ht-degree: 99%
+source-wordcount: '4406'
+ht-degree: 87%
 ---
 # Adobe Experience Manager Assets 모듈
 
@@ -111,15 +111,21 @@ Adobe Experience Manager Assets 모듈에 대한 연결을 만들려면 다음 �
 
      이 구성에는 Adobe Admin Console의 정보가 필요합니다.
 
-   * **AEM Assets 기본(Adobe Managed Services)**
+   * **AEM Assets 기본**
 
-     이 구성에는 사용자 이름과 암호가 필요합니다.
+     이 구성은 Adobe Managed Services용이며 사용자 이름과 암호가 필요합니다.
+
+   * **AEM Assets 서버 간**
+
+     이 구성에는 AEM Developer Console의 OAuth 서버 간 자격 증명이 필요합니다.
 
 3. 생성할 연결 유형의 필드를 입력합니다.
 
    AEM Assets as a Cloud Service의 경우 [AEM Assets as a Cloud Service에 대한 연결 구성](#configure-the-connection-for-aem-assets-as-a-cloud-service)을 참조하십시오.
 
-   AEM Assets 기본(Adobe Managed Services)의 경우, [AEM Assets 기본에 대한 연결 구성](#configure-the-connection-for-aemassets-basic-adobe-managed-services)을 참조하십시오.
+   AEM Assets Basic의 경우 [AEM Assets Basic에 대한 연결 구성](#configure-the-connection-for-aemassets-basic-adobe-managed-services)을 참조하십시오.
+
+   AEM Assets Server-to-Server에 대해서는 [AEM Assets Server-to-Server에 대한 연결 구성](#configure-the-connection-for-aem-assets-server-to-server)을 참조하십시오.
 
 4. 연결을 저장하고 모듈로 돌아가려면 **계속**&#x200B;을 클릭합니다.
 
@@ -187,6 +193,10 @@ Adobe Experience Manager Assets 모듈에 대한 연결을 만들려면 다음 �
                   <td role="rowheader">인증 URL</td>
                   <td>이 계정에 대한 인증 URL을 입력합니다.</td>
               </tr>
+              <tr>
+                  <td role="rowheader">신뢰할 수 있는 CA 인증서(PEM)</td>
+                  <td>선택 사항입니다. <b>고급 설정 표시</b>를 클릭하여 이 필드를 표시합니다. Adobe Experience Manager 서버가 개인 인증 기관의 인증서 또는 자체 서명된 인증서를 사용하는 경우 사용합니다. 자세한 내용은 <a href="#trusted-ca-certificate-pem">신뢰할 수 있는 CA 인증서(PEM)</a>를 참조하십시오.</td>
+              </tr>
           </tbody>
       </table>
 
@@ -215,8 +225,101 @@ Adobe Experience Manager Assets 모듈에 대한 연결을 만들려면 다음 �
                 <td role="rowheader">암호</td>
                 <td>이 연결이 사용하는 AEM Assets 계정의 암호를 입력합니다.</td>
             </tr>
+            <tr>
+                <td role="rowheader">신뢰할 수 있는 CA 인증서(PEM)</td>
+                <td>선택 사항입니다. <b>고급 설정 표시</b>를 클릭하여 이 필드를 표시합니다. Adobe Experience Manager 서버가 개인 인증 기관의 인증서 또는 자체 서명된 인증서를 사용하는 경우 사용합니다. 자세한 내용은 <a href="#trusted-ca-certificate-pem">신뢰할 수 있는 CA 인증서(PEM)</a>를 참조하십시오.</td>
+            </tr>
         </tbody>
     </table>
+
+### AEM Assets 서버 간 연결 구성 {#configure-the-connection-for-aem-assets-server-to-server}
+
+다음 모듈에서 서버 간 연결을 사용할 수 있습니다.
+
+* 업로드 완료
+* 폴더 또는 에셋 복사
+* 레코드 만들기
+* 폴더, 에셋 또는 렌디션 삭제
+* 폴더 목록 가져오기
+* 미리 서명된 스토리지 가져오기
+* 업로드 시작
+* 폴더 또는 에셋 이동
+* 레코드 업데이트
+* 에셋 업로드
+
+>[!NOTE]
+>
+>모듈에서 서버 간 연결을 선택하면 추가 AEM 권한이 부여되지 않습니다. 기술 계정은 여전히 관련 환경, 폴더 및 작업에 액세스해야 합니다.
+
+<table style="table-layout:auto"> 
+        <col/>
+        <col/>
+        <tbody>
+            <tr>
+                <td role="rowheader">연결 이름</td>
+                <td>이 연결의 이름을 입력합니다.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">뒤쪽 슬래시가 없는 인스턴스 URL</td>
+                <td>Adobe Experience Manager 인스턴스의 URL을 입력합니다. URL 끝에 슬래시 <code>/</code>를 포함하지 마십시오.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">계정 세부 정보 채우기 옵션</td>
+                <td>
+                    <p>자격 증명 제공 방법을 선택합니다.</p>
+                    <ul>
+                        <li><p><b>JSON 제공</b>: 자격 증명을 JSON으로 붙여 넣습니다.</p></li>
+                        <li><p><b>수동으로 입력</b>: 자체 필드에 각 값을 입력합니다.</p></li>
+                    </ul>
+                    <p>수동으로 구성한 기존 연결이 계속 작동합니다.</p>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">JSON 형식의 기술 계정 세부 정보</td>
+                <td>
+                    <p>JSON을 제공하는 경우 클라이언트 암호를 만들 때 AEM Developer Console에서 다운로드한 OAuth 서버 간 자격 증명을 붙여 넣습니다. Workfront Fusion은 원시 JSON 또는 <code>integration</code> 개체에 래핑된 JSON을 허용합니다.</p>
+                    <p>JSON에는 다음 항목이 포함되어야 합니다.</p>
+                    <ul>
+                        <li><p>IMS 엔드포인트 호스트 이름</p></li>
+                        <li><p>OAuth 범위</p></li>
+                        <li><p>기술 계정 클라이언트 ID</p></li>
+                        <li><p>클라이언트 암호 값입니다. 암호 ID가 아닌 값을 사용합니다.</p></li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">클라이언트 ID</td>
+                <td>세부 사항을 수동으로 입력하는 경우 AEM Developer Console에서 기술 계정 클라이언트 ID를 입력합니다.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">클라이언트 암호</td>
+                <td>세부 정보를 수동으로 입력하는 경우 AEM Developer Console에서 클라이언트 암호 값을 입력합니다. 암호 ID가 아닌 값을 입력합니다.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">범위</td>
+                <td>세부 정보를 수동으로 입력하는 경우 연결에 대한 OAuth 범위를 입력합니다.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">신뢰할 수 있는 CA 인증서(PEM)</td>
+                <td>선택 사항입니다. <b>고급 설정 표시</b>를 클릭하여 이 필드를 표시합니다. Adobe Experience Manager 서버가 개인 인증 기관의 인증서 또는 자체 서명된 인증서를 사용하는 경우 사용합니다. 자세한 내용은 <a href="#trusted-ca-certificate-pem">신뢰할 수 있는 CA 인증서(PEM)</a>를 참조하십시오.</td>
+            </tr>
+        </tbody>
+    </table>
+
+### 신뢰할 수 있는 CA 인증서(PEM) {#trusted-ca-certificate-pem}
+
+AEM Assets as a Cloud Service, AEM Assets Basic 및 AEM Assets 서버 간 연결에는 각각 선택적 고급 필드인 **신뢰할 수 있는 CA 인증서(PEM)**&#x200B;가 있습니다. 이를 통해 개인 인증 기관 또는 자체 서명된 AEM 서버 인증서를 신뢰할 수 있습니다. 이 기능은 주로 온-프레미스 Adobe Experience Manager 서버를 사용하는 경우에 유용합니다.
+
+이 필드를 사용하려면:
+
+* `BEGIN CERTIFICATE` 및 `END CERTIFICATE` 줄을 포함하여 전체 공개 PEM 인증서를 붙여넣습니다.
+* 루트 CA와 중간 CA 등 두 개 이상의 인증서를 신뢰하려면 동일한 필드에 인증서를 함께 붙여 넣습니다.
+* 개인 키를 제공하지 않습니다.
+* 서버가 일반적으로 신뢰할 수 있는 인증서를 사용하는 경우 필드를 비워 둡니다.
+
+>[!NOTE]
+>
+>인증서 확인은 활성화된 상태로 유지됩니다. 서버 인증서는 유효하고 만료되지 않았어야 하며 인스턴스 URL의 호스트 이름과 일치해야 합니다. 인증서를 제공해도 네트워크 허용 목록에 추가, 인증 또는 AEM 권한이 무시됩니다.
 
 
 ## Adobe Experience Manager Assets 모듈 및 해당 필드

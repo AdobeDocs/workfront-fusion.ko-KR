@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1366'
-ht-degree: 8%
+source-wordcount: '1394'
+ht-degree: 7%
 ---
 # 데이터 저장소 만들기 및 관리
 
@@ -40,6 +40,8 @@ ht-degree: 8%
 Workfront Fusion의 데이터 저장소에 대한 비디오 소개는 다음을 참조하십시오.
 
 * [데이터 저장소](https://video.tv.adobe.com/v/3427029/){target=_blank}
+
+데이터 저장소를 사용하여 적절한 순서로 레코드를 처리하는 방법에 대한 예제를 보려면 문서 속도 향상 시나리오에서 [데이터 저장소의 올바른 큐](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fair-queue-in-a-data-store)를 참조하십시오.
 
 ## 액세스 요구 사항
 

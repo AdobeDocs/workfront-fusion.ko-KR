@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '302'
-ht-degree: 4%
+source-wordcount: '379'
+ht-degree: 3%
 ---
 # 웹후크 편집
 
@@ -56,3 +56,11 @@ ht-degree: 4%
 1. 화면 하단의 파란색 배너에서 **편집**&#x200B;을 클릭합니다.
 1. 웹후크를 원하는 대로 편집합니다.
 1. 웹후크를 저장하고 웹후크 목록으로 돌아가려면 **저장**&#x200B;을 클릭합니다.
+
+## 웹후크의 우선 순위 설정
+
+작업자 풀의 모든 시나리오가 하나의 큐를 공유합니다. 많은 시나리오가 작업자를 위해 경쟁할 때 우선 순위가 높은 웹후크의 메시지가 먼저 처리됩니다. 이미 진행 중인 실행은 중단되지 않습니다.
+
+**Webhooks** 페이지의 **우선 순위** 열에서 Webhook의 우선 순위를 설정했습니다. 팀 관리자, 조직 관리자 및 조직 소유자는 Webhook의 우선 순위를 변경할 수 있습니다.
+
+자세한 내용은 문서 속도 향상 시나리오에서 [Webhook 우선 순위](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#webhook-priority)를 참조하십시오.

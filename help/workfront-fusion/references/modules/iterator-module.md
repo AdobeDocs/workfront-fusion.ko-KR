@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 15%
+source-wordcount: '636'
+ht-degree: 14%
 ---
 # [!UICONTROL 반복자] 모듈
 
@@ -57,6 +57,8 @@ ht-degree: 15%
 일반 반복자 모듈에는 단일 필드인 [!UICONTROL 배열] 필드가 있습니다. 이 필드에는 별도의 번들로 변환하거나 분할할 배열이 포함됩니다.
 
 ![반복자 설정](assets/set-up-iterator.jpg)
+
+반복자와 집계자가 시나리오 속도에 영향을 주는 방법에 대한 자세한 내용은 문서 시나리오 속도 향상에서 [반복자 및 집계](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator)를 참조하십시오.
 
 다른 커넥터들은 그 반복기에 특정한 반복기 모듈들을 포함할 수 있다. 여기에는 반복할 배열을 출력하는 모듈을 선택할 수 있는 Source 모듈 필드가 포함되어 있습니다.
 

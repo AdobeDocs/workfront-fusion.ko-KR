@@ -13,14 +13,16 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '575'
-ht-degree: 18%
+source-wordcount: '599'
+ht-degree: 17%
 ---
 # 시나리오 예약
 
 기본적으로 시나리오는 15분마다 실행됩니다. 활성화된 시나리오가 실행되는 시기와 빈도를 정의하여 이를 변경할 수 있습니다. Fusion 시나리오는 5분마다 실행되도록 예약할 수 있습니다.
+
+시나리오의 예약된 실행은 겹치지 않습니다. 자세한 내용은 문서 시나리오 속도 향상에서 [예약된 실행](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#scheduled-runs) 및 [일정에 따른 일괄 처리](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#batch-on-a-schedule)를 참조하십시오.
 
 ## 액세스 요구 사항
 

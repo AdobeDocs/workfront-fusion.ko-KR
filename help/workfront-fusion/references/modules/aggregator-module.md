@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '810'
-ht-degree: 11%
+source-wordcount: '834'
+ht-degree: 10%
 ---
 # [!UICONTROL 집계] 모듈
 
@@ -101,6 +101,8 @@ ht-degree: 11%
 >
 >원본 모듈과 [!UICONTROL 집계] 모듈 사이의 모듈에서 생성된 번들이 [!UICONTROL 집계] 모듈에서 출력되지 않습니다. [!UICONTROL 집계] 이후 흐름의 모듈에서 이러한 번들에 액세스할 수 없습니다. 소스 모듈과 [!UICONTROL 집계] 모듈 사이의 모듈에서 출력된 번들의 데이터가 필요한 경우 [!UICONTROL 집계] 모듈의 설정에 해당 항목을 포함해야 합니다([!UICONTROL 배열 집계] 모듈의 설정에서 [!UICONTROL 집계된 필드] 필드).
 
+
+집계자가 시나리오에서 수행하는 호출 수를 줄이는 방법에 대한 자세한 내용은 시나리오 속도 향상 문서에서 [반복자 및 집계](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator)를 참조하십시오.
 
 ## 집계자의 작동 방식에 대한 예제 시나리오
 

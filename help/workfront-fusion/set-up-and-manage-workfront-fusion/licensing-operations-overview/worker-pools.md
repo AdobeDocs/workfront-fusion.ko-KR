@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: b800142d824927e5765eed50a831731e6b5d9925
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '483'
-ht-degree: 19%
+source-wordcount: '506'
+ht-degree: 18%
 ---
 # 작업자 풀
 
@@ -58,6 +58,8 @@ ht-degree: 19%
 * 실행 큐.
 
 시나리오가 실행되면 작업자 풀의 실행 큐에 전달됩니다. 풀의 작업자는 실행 풀에서 작업을 지속적으로 가져와 병렬로 처리합니다.
+
+시나리오가 작업자를 공유하는 방법과 시나리오 실행 속도를 높이거나 제어하는 방법에 대한 자세한 내용은 [시나리오 속도 높이기](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md)를 참조하십시오.
 
 실행 큐 깊이가 증가하여 모든 기존 작업자가 사용 중인 경우 Workfront Fusion은 더 많은 작업자를 추가하여 풀의 크기를 자동으로 조정합니다. 동적 및 이벤트 기반 방식으로 확장이 가능합니다. 즉, 사용자 또는 조직의 조치 없이 실시간 로드에 따라 용량이 초과되거나 계약됩니다.
 

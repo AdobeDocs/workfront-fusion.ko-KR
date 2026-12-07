@@ -12,9 +12,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1950'
+source-wordcount: '2005'
 ht-degree: 4%
 ---
 # 시나리오 설정 구성
@@ -102,6 +102,8 @@ ht-degree: 4%
 >[!NOTE]
 >
 >다음 페이로드가 시작되기 전에 각 페이로드가 처리되므로 자동 처리가 지연됩니다.
+
+순차적 처리에서는 한 번에 한 작업자로 시나리오를 제한하므로 속도가 느려질 수 있습니다. 자세한 내용은 시나리오 속도 향상 문서에서 [순차적 처리](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-processing)를 참조하십시오.
 
 **미완료 실행**: &quot;미완료 실행&quot;도 사용하도록 설정된 경우 시나리오를 실행하는 동안 오류가 발생하면 해당 시나리오는 일시 중지됩니다. 그런 다음 다음 다음 중 하나가 발생합니다.
 
@@ -213,6 +215,8 @@ Dropbox 폴더에 100개의 파일이 추가되고 최대 주기 옵션이 10으
 이 페이지에 대한 자세한 내용은 [시나리오 세부 정보](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-details.md)를 참조하세요.
 
 >[!ENDSHADEBOX]
+
+순차적 처리와 함께 최대 주기 수를 사용하여 시나리오의 실행 속도를 제어하는 방법에 대한 자세한 내용은 시나리오 속도 향상 문서에서 [순차적 일괄 처리](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-batching)를 참조하십시오.
 
 ### 연속 오류 수
 

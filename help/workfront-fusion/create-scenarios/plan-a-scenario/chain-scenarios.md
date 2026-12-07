@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1744'
+source-wordcount: '1780'
 ht-degree: 8%
 ---
 # 여러 시나리오를 함께 연결
@@ -33,6 +33,8 @@ ht-degree: 8%
 상위 시나리오가 하위 시나리오가 데이터를 반환하기를 기다리는 경우 해당 시간은 상위 시나리오의 시간 제한에 포함되지 않습니다. 예를 들어 상위 시나리오는 5개의 하위 시나리오를 호출하며, 각 시나리오가 실행되는 데 총 50분 동안 10분이 소요됩니다. 상위 시나리오의 모듈 자체는 실행하는 데 15분이 소요됩니다. 총 65분이 경과하여 시간 제한 40분을 초과하더라도 상위 시나리오는 시간 초과되지 않습니다.
 
 시간 초과를 포함하여 Fusion의 성능 보호 기능에 대한 자세한 내용은 [Fusion 성능 보호 기능](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md)을 참조하십시오.
+
+체인 시나리오를 사용하여 처리 속도를 높이는 방법에 대한 자세한 내용은 문서 속도 향상 시나리오에서 [체인: 대기 또는 실행 및 삭제](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget) 및 [하위 시나리오로 팬 아웃](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fan-out-to-child-scenarios)을 참조하십시오.
 
 체인 모듈 구성에 대한 지침은 [체인 모듈](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)을 참조하십시오.
 

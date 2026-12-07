@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1322'
+source-wordcount: '1355'
 ht-degree: 9%
 ---
 # 즉시 트리거(웹후크)
@@ -177,6 +177,8 @@ Workfront Fusion은 30일 동안 웹후크 페이로드를 저장합니다. 웹�
 ## 사용자 지정 웹 후크
 
 자신만의 웹후크를 만들 수 있습니다. 자세한 내용은 [웹후크](/help/workfront-fusion/references/apps-and-modules/universal-connectors/webhooks-updated.md)를 참조하십시오.
+
+하위 시나리오에서 사용자 지정 웹 후크를 호출하고 상위 시나리오가 응답을 기다리는지 여부에 대한 자세한 내용은 시나리오 속도 향상 문서에서 [HTTP로 하위 시나리오 호출](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#call-a-child-scenario-with-http)을 참조하십시오.
 
 ## 리소스
 

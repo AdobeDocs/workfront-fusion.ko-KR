@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '2290'
+source-wordcount: '2317'
 ht-degree: 4%
 ---
 # [!UICONTROL 도구]
@@ -228,6 +228,8 @@ ht-degree: 4%
 이 모듈에서는 시나리오 흐름을 최대 300초(5분) 동안 지연할 수 있습니다.
 
 이 함수는 예를 들어, 대량 SMS 또는 이메일을 보낼 때 [!DNL target] 서비스 서버 로드를 줄이거나 사람의 동작을 모방하려는 경우 유용할 수 있습니다.
+
+휴지 시나리오는 작업자 풀의 다른 시나리오에서 사용할 수 없는 작업자를 보유합니다. 자세한 내용은 문서 속도 향상 시나리오에서 [절전 모드](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sleeps)를 참조하십시오.
 
 <table style="table-layout:auto"> 
  <col> 

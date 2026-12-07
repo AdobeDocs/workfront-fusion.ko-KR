@@ -192,7 +192,7 @@ Sleep 모듈에 대한 자세한 내용은 문서 도구 모듈에서 [Sleep](/h
 
 다음 예에서는 20개 항목이 각각 10초 정도 걸립니다. 한 번의 실행에서 반복기는 3분 20초가 소요됩니다. 4명의 무료 근로자가 51초 동안 화재 및 잊기. 각 아이를 기다리는 데 3분 25초가 소요됩니다.
 
-![반복자가 한 번에 처리한 항목 중 {20개가 하위 시나리오로 확장되어 각 하위 항목을 기다리는 중](assets/speed-fan-out.gif)
+![반복자가 한 번에 처리한 항목 중 &lbrace;20개가 하위 시나리오로 확장되어 각 하위 항목을 기다리는 중](assets/speed-fan-out.gif)
 
 체인 및 HTTP 모듈을 구성하는 방법에 대한 자세한 내용은 [체인 모듈](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md) 및 [HTTP 모듈](/help/workfront-fusion/references/apps-and-modules/universal-connectors/http-modules.md)을 참조하십시오.
 

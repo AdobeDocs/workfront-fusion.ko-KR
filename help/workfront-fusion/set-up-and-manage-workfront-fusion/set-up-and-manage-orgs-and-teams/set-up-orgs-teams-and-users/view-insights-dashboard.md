@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 063bff9a3ad5c48880372903d6cb6ec52d20b8e6
+source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1977'
 ht-degree: 2%
 ---
 # 조직에 대한 인사이트 대시보드 보기
@@ -82,6 +82,21 @@ Fusion Insights 대시보드의 다음 영역에서 지표를 볼 수 있습니�
 이 순위 목록에는 최근 주, 월 또는 연도에 가장 많은 작업을 실행한 팀이 표시되며, 각 팀의 전체 점유율은 이 수에 포함됩니다. **Webhook 큐** 위젯을 포함하여 팀별로 다른 위젯을 필터링하려면 팀을 클릭합니다.
 * 작업별 **주요 시나리오**
 이 차트를 통해 가장 많은 작업을 사용하는 시나리오를 볼 수 있습니다. 특정 팀을 선택하거나 마지막 일, 주 또는 월의 데이터를 볼 수 있습니다.
+* **데이터 저장소 저장소**
+이 위젯은 팀의 데이터 저장소가 얼마나 가득 찼는지 보여주므로 곧 공간이 부족해질 저장소를 찾을 수 있습니다.
+
+  * 위젯에는 선택한 팀의 데이터 저장소가 가장 먼저 나열되며 빈 데이터 저장소는 마지막에 나열됩니다. 각 행에는 저장소 이름이 표시됩니다. 스토어를 열려면 이름을 클릭합니다.
+  * 각 막대에는 `size / max size` 레이블이 지정된 저장소 자체 용량이 얼마나 사용되는지 표시됩니다. 바의 색상은 스토어가 얼마나 가득 찼는지 보여 줍니다.
+
+    * 파란색: 상점이 보통 수준에 있습니다.
+    * 주황색, **[!UICONTROL 높음]** 배지 사용: 스토어가 용량의 50% 이상입니다.
+    * 빨강, **[!UICONTROL 제한에 근접]** 배지 사용: 스토어의 용량이 80% 이상입니다.
+
+  * 위젯의 오른쪽 상단 모서리는 팀이 모든 데이터 저장소에서 할당한 스토리지의 양을 팀의 스토리지 제한과 비교하여 보여줍니다. 예를 들어 &quot;500MB 중 70MB가 할당됨&quot;입니다. 팀에 제한이 없는 경우 위젯에 할당된 양만 표시됩니다(예: &quot;70MB 할당됨&quot;).
+  * 위젯은 한 번에 한 팀에 대한 데이터 저장소를 표시합니다. 팀을 선택하려면 리소스 헤더에서 팀 선택기를 사용합니다. **팀별 작업** 위젯에서 팀을 클릭하면 이 위젯에서도 해당 팀이 선택됩니다.
+  * 스크롤할 때 목록에 더 많은 데이터 저장소가 로드됩니다. 팀에 데이터 저장소가 없는 경우 위젯에 &quot;아직 데이터 저장소가 없음&quot;이 표시됩니다. 위젯을 로드할 수 없는 경우 &quot;데이터 저장소 저장소를 로드할 수 없습니다&quot;라는 메시지가 표시됩니다. 위젯을 업데이트하려면 **[!UICONTROL 새로 고침]**&#x200B;을 클릭하세요.
+
+  <!-- BECKY CHECK ME: The request refers to "the team picker in the Resources header", but this article does not describe a Resources section or header. Confirm the exact name and location of that header and picker in the live UI. Also confirm whether the Refresh button in the request is the widget's own Refresh button or the page-level Refresh button described under "Refresh the Insights dashboard", and whether "the top-right corner" is the top-right corner of the widget. -->
 
 >[!NOTE]
 >

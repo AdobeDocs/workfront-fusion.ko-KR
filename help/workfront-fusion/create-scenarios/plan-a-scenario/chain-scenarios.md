@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1780'
-ht-degree: 8%
+source-wordcount: '1701'
+ht-degree: 9%
 ---
 # 여러 시나리오를 함께 연결
-
->[!IMPORTANT]
->
->이 기능은 Beta에 있으며 미션 크리티컬 프로덕션 워크플로우에는 권장되지 않습니다. Beta 기능에서는 동작이 변경되고 극단적 사례는 완전히 처리되지 않을 수 있습니다.
->
->안정적인 통합을 위해 HTTP 요청 모듈을 사용하여 웹후크를 통해 두 번째 시나리오를 트리거하는 것을 고려해 보십시오. 이 패턴은 완전히 지원되는 기본 형식을 사용하고 각 시나리오에 독립적인 실행 제어를 제공합니다.
->
->체인 시나리오를 사용하려면 이 문서에서 디자인 지침 및 제약 조건을 신중하게 검토하십시오. 특히 [모범 사례](#best-practices) 섹션을 검토하십시오.
 
 시나리오를 서로 연결하여 한 시나리오가 다른 시나리오를 트리거하고 두 번째 시나리오의 데이터 출력을 첫 번째 시나리오로 반환할 수 있습니다. 이렇게 하면 여러 시나리오에서 시나리오 섹션을 복제할 필요가 없는 보다 모듈식 시나리오 생성을 수행할 수 있습니다.
 

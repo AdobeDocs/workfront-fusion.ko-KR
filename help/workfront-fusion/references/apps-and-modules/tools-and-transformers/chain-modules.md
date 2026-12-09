@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 10%
+source-wordcount: '858'
+ht-degree: 11%
 ---
 # 체인 모듈
-
->[!IMPORTANT]
->
->이 기능은 Beta에 있으며 미션 크리티컬 프로덕션 워크플로우에는 권장되지 않습니다. Beta 기능에서는 동작이 변경되고 극단적 사례는 완전히 처리되지 않을 수 있습니다.
->
->안정적인 통합을 위해 HTTP 요청 모듈을 사용하여 웹후크를 통해 두 번째 시나리오를 트리거하는 것을 고려해 보십시오. 이 패턴은 완전히 지원되는 기본 형식을 사용하고 각 시나리오에 독립적인 실행 제어를 제공합니다.
->
->체인 시나리오를 사용하려면 [여러 시나리오를 함께 연결](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)하여 디자인 지침을 확인하십시오.
 
 체인 모듈을 사용하면 한 시나리오를 다른 시나리오에 연결할 수 있습니다.
 

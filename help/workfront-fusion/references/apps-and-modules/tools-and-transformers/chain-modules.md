@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 10%
+source-wordcount: '858'
+ht-degree: 11%
 ---
 # 체인 모듈
-
->[!IMPORTANT]
->
->이 기능은 Beta에 있으며 미션 크리티컬 프로덕션 워크플로우에는 권장되지 않습니다. Beta 기능에서는 동작이 변경되고 극단적 사례는 완전히 처리되지 않을 수 있습니다.
->
->안정적인 통합을 위해 HTTP 요청 모듈을 사용하여 웹후크를 통해 두 번째 시나리오를 트리거하는 것을 고려해 보십시오. 이 패턴은 완전히 지원되는 기본 형식을 사용하고 각 시나리오에 독립적인 실행 제어를 제공합니다.
->
->체인 시나리오를 사용하려면 [여러 시나리오를 함께 연결](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)하여 디자인 지침을 확인하십시오.
 
 체인 모듈을 사용하면 한 시나리오를 다른 시나리오에 연결할 수 있습니다.
 
@@ -102,7 +94,7 @@ ht-degree: 10%
 > * **이 모듈을 반복기에 넣을 때 주의하십시오.** 큰 반복기의 각 항목에 대해 하위 시나리오를 발송하면 상당한 플랫폼 로드가 생성됩니다. 하위 시나리오의 논리 또는 반복기 외부에서 공유된 조회를 미리 계산하는 것을 고려하십시오.
 > * **실행 및 삭제**&#x200B;은(는) 부모가 하위 항목을 실행했는지 또는 성공했는지 여부를 볼 수 없음을 의미합니다. 하위 오류가 독립적으로 모니터링되는 경우에만 사용합니다.
 >
-> 전체 디자인 지침을 보려면 [여러 시나리오를 함께 연결](https://experienceleague.adobe.com/ko/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)을 참조하십시오.
+> 전체 디자인 지침을 보려면 [여러 시나리오를 함께 연결](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)을 참조하십시오.
 
 >[!NOTE]
 >

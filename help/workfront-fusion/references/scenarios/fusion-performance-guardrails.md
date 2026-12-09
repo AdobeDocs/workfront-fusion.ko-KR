@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1445'
-ht-degree: 72%
+source-wordcount: '1366'
+ht-degree: 76%
 ---
 # Fusion 성능 가드레일
 
@@ -34,7 +34,7 @@ ht-degree: 72%
   >
   > 체인 기능을 사용하면 40분 이상 워크플로우를 실행할 수 있지만 이는 지원되는 해결 방법이 아니라 디자인 위험 신호로 간주해야 합니다. 여러 장기 실행 하위 시나리오에 걸친 상위 시나리오에는 전체 시간 초과 경계가 없습니다. 하위 시나리오가 중단되거나 플랫폼 문제가 발생하면 상위 시나리오가 오류 없이 자동 복구 없이 무기한 대기합니다.
   >
-  > 40분 제한을 피하기 위해 시나리오 디자인에 체인이 필요한 경우 프로덕션에 배포하기 전에 아키텍처를 검토하십시오. 디자인 지침은 [여러 시나리오 함께 연결](https://experienceleague.adobe.com/ko/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)을 참조하십시오.
+  > 40분 제한을 피하기 위해 시나리오 디자인에 체인이 필요한 경우 프로덕션에 배포하기 전에 아키텍처를 검토하십시오. 디자인 지침은 [여러 시나리오 함께 연결](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)을 참조하십시오.
 * 시나리오 블루프린트의 최대 크기는 **5MB**&#x200B;이지만 시나리오 크기를 **3MB** 미만으로 유지하는 것이 좋습니다.
 
   많은 필드를 가진 데이터를 만들거나 업데이트하는 앱 모듈은 블루프린트가 매우 클 수 있습니다.
@@ -44,14 +44,6 @@ ht-degree: 72%
 
 * 시나리오에는 모듈 수에 제한이 없지만, 150개 이상의 모듈이 있는 시나리오는 Workfront Fusion 시스템의 성능에 부정적인 영향을 미칩니다. 이러한 이유로 150개 이상의 모듈로 시나리오를 만드는 것은 권장하지 않습니다.
 * 시나리오 이름은 120자를 초과할 수 없습니다.
-
-## 체인 시나리오
-
-* 시나리오 체인 기능은 Beta에 있으며 미션 크리티컬 워크플로우에는 권장되지 않습니다. Beta 기능에서는 동작이 변경되고 극단적 사례는 완전히 처리되지 않을 수 있습니다.
-
-  안정적인 통합을 위해 HTTP 요청 모듈을 사용하여 Webhook을 통해 두 번째 시나리오를 트리거하는 것이 좋습니다. 이 패턴은 완전히 지원되는 프리미티브를 사용하고 각 시나리오에 독립적인 실행 제어를 제공합니다.
-
-  체인 시나리오를 사용하려면 문서 [여러 시나리오를 함께 연결](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)에서 디자인 지침과 제약 조건을 검토하십시오.
 
 ## 작업
 

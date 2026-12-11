@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '858'
+source-wordcount: '823'
 ht-degree: 11%
 ---
 # 체인 모듈
@@ -89,12 +89,10 @@ ht-degree: 11%
 >[!IMPORTANT]
 >
 > 프로덕션 시나리오에서 이 모듈을 구성하기 전에 다음을 검토하십시오.
->
-> * 실행 및 삭제 기능을 사용하지 않도록 설정한 경우 이 시나리오에서 **커밋 트리거를 마지막으로 사용하지 않음**. 커밋 트리거를 마지막으로 수행하면 하위 응답을 기다리는 동안 시나리오가 일시 중단되어 다시 시도되며 다시 시도 루프가 무제한 생성됩니다.
 > * **이 모듈을 반복기에 넣을 때 주의하십시오.** 큰 반복기의 각 항목에 대해 하위 시나리오를 발송하면 상당한 플랫폼 로드가 생성됩니다. 하위 시나리오의 논리 또는 반복기 외부에서 공유된 조회를 미리 계산하는 것을 고려하십시오.
 > * **실행 및 삭제**&#x200B;은(는) 부모가 하위 항목을 실행했는지 또는 성공했는지 여부를 볼 수 없음을 의미합니다. 하위 오류가 독립적으로 모니터링되는 경우에만 사용합니다.
 >
-> 전체 디자인 지침을 보려면 [여러 시나리오를 함께 연결](https://experienceleague.adobe.com/ko/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)을 참조하십시오.
+> 전체 디자인 지침을 보려면 [여러 시나리오를 함께 연결](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)을 참조하십시오.
 
 >[!NOTE]
 >

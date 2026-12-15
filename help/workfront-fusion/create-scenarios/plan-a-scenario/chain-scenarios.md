@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '1701'
+source-wordcount: '1652'
 ht-degree: 9%
 ---
 # 여러 시나리오를 함께 연결
@@ -115,10 +115,6 @@ Workfront Fusion은 데이터 구조를 사용하여 상위 시나리오에서 �
 ### 오류 처리를 사용하여 응답 확인
 
 상위 시나리오가 계속하기 전에 하위 시나리오의 응답을 기다리고 있으므로 오류가 발생하더라도 응답을 제공하도록 하위 시나리오가 빌드되었는지 확인해야 합니다.
-
-### &quot;Commit Trigger Last (CTL)&quot; 설정을 사용하지 않음
-
-체인 시나리오와 함께 시나리오 설정 &quot;Commit Trigger Last (CTL)&quot;를 사용하지 않는 것이 좋습니다. 체인 기능을 사용하는 시나리오에서 다시 시도 동작이 필요한 경우 정의된 최대 다시 시도 횟수로 오류 처리 경로를 사용하여 명시적으로 구현하십시오.
 
 ### 중첩 깊이 제한
 

@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 759bfd6f1cf59e597053db18c69f4aa724f60049
+source-git-commit: 6baa067b8dd78044868c6fbb6a93365fb47cec84
 workflow-type: tm+mt
-source-wordcount: '549'
-ht-degree: 87%
+source-wordcount: '557'
+ht-degree: 86%
 ---
 # Fusion 애플리케이션 및 해당 모듈 참조: 문서 색인
 
@@ -49,6 +49,7 @@ Fusion은 Adobe의 많은 제품과 서비스에 커넥터를 제공합니다.
 
 * [Adobe App Builder 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-app-builder.md)
 * [Adobe Acrobat Sign 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-sign-modules.md)
+* [Acrobat 모듈의 Analyzer](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/analyzer-in-acrobat-modules.md)
 * [Adobe Authenticator 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-authenticator-modules.md)
 * [Adobe Campaign 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-campaign-classic-connector.md)
 * [Adobe Content Tagger 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/content-tagging-modules.md)
@@ -105,6 +106,7 @@ Fusion은 다양한 제3자 애플리케이션을 위한 커넥터를 제공합�
 * [이메일 모듈](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/email-modules.md)
 * [Figma 모듈](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/figma-modules.md)
 * [Github 모듈](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github.md)
+* [GitHub Copilot 에이전트 모듈](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github-copilot-agent-modules.md)
 * [GitLab 모듈](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gitlab-modules.md)
 * [Gmail 모듈](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gmail-modules.md)
 * [Google 캘린더 모듈](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/google-calendar-modules.md)

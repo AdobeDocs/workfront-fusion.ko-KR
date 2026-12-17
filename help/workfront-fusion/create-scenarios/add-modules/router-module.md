@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '1869'
+source-wordcount: '1882'
 ht-degree: 6%
 ---
 # 라우터 모듈 추가 및 경로 구성
@@ -247,7 +247,7 @@ ht-degree: 6%
 
 라우터를 접어도 어떤 것도 제거되거나 비활성화되지 않습니다. 검색, 유효성 검사, 라이브 트레일 및 실행 기록은 그 안에 있는 모듈을 표시해야 할 때 접힌 라우터를 자동으로 확장합니다.
 
-접힌 상태는 시나리오와 함께 저장되고 실행 취소 및 재실행과 함께 작동합니다. 시나리오 실행을 검토할 때 항상 전체 시나리오가 표시됩니다.
+접힌 상태는 사용자에게만 저장되므로 다른 사용자의 시나리오는 변경되지 않습니다. 자세한 내용은 [자신의 시나리오 레이아웃](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-editor.md#your-own-layout-of-a-scenario).<!-- BECKY CHECK ME: The previous text said the folded state is saved with the scenario and works with undo and redo. The new handoff says folding is now saved only for the user and undo/redo do not apply to layout changes. Confirm the undo/redo part for folding. -->을 참조하세요. 시나리오 실행을 검토할 때 항상 전체 시나리오가 표시됩니다.
 
 ## 예: `if/else` 사용 사례
 

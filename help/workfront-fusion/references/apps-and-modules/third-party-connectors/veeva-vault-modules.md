@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: cb90aa39325068566e17bbb102969a537e527dc2
+source-git-commit: 76135cf3f4591ad9462c59ba780abd5fd492f8cf
 workflow-type: tm+mt
-source-wordcount: '4353'
-ht-degree: 14%
+source-wordcount: '4415'
+ht-degree: 13%
 ---
 # Veeva Vault 모듈
 
@@ -75,7 +75,7 @@ Veeva Vault 모듈을 사용하려면 Veeva Vault 계정이 있어야 합니다.
 
 Veeva Vault 모듈 내에서 직접 Veeva Vault 계정에 연결할 수 있습니다.
 
-연결을 만들 때 암호를 사용할지 또는 OAuth2 인증을 사용할지 여부를 선택할 수 있습니다.
+연결을 만들 때 암호를 사용할지 또는 OAuth2 인증을 사용할지 여부를 선택할 수 있습니다. 두 가지 OAuth2 연결 유형이 있습니다. 하나는 클라이언트 자격 증명 권한 부여 유형을 사용하고 다른 하나는 인증 코드 권한 부여 유형을 사용합니다.
 
 ### 사용자 이름과 암호를 사용하여 Veeva Vault에 연결
 
@@ -114,8 +114,15 @@ Veeva Vault 모듈 내에서 직접 Veeva Vault 계정에 연결할 수 있습�
 
 ### OAuth2 인증을 사용하여 Veeva Vault에 연결
 
+Veeva Vault에는 두 가지 OAuth2 연결 유형이 있습니다. 인증 요구 사항과 일치하는 연결 유형을 선택합니다.
+
+* `Veeva Oauth 2`: 클라이언트 자격 증명 부여 유형을 사용합니다.
+* `Veeva Oauth 2 (authorization code)`: 인증 코드 부여 형식을 사용합니다.
+
+필드는 두 연결 유형에 대해 동일합니다.
+
 1. Veeva Vault 모듈에서 Connection 필드 옆에 있는 **추가**&#x200B;를 클릭합니다.
-1. **연결 유형** 필드에서 `Veeva Oauth 2`을(를) 선택합니다.
+1. **연결 유형** 필드에서 `Veeva Oauth 2` 또는 `Veeva Oauth 2 (authorization code)`을(를) 선택합니다.
 1. 다음 필드를 입력합니다.
 
    <table style="table-layout:auto"> 

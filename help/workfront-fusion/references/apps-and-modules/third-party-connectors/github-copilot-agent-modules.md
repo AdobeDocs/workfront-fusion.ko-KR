@@ -170,7 +170,7 @@ Adobe Workfront Fusion 라이선스에 대한 자세한 내용은 [Adobe Workfro
    <td role="rowheader">[!UICONTROL 프롬프트]</td>
    <td>
     <p>보낼 텍스트를 입력하거나 매핑합니다. 프롬프트는 비워둘 수 없으며 32KiB의 UTF-8 데이터보다 클 수 없습니다. 제한은 문자가 아닌 바이트를 기준으로 합니다.</p>
-    <p>프롬프트가 [!DNL GitHub] 및 [!DNL Copilot](으)로 전송됩니다.</p>
+    <p>프롬프트가 [!DNL GitHub] 및 [!DNL Copilot] (으)로 전송됩니다.</p>
    </td>
   </tr>
   <tr>
@@ -290,7 +290,7 @@ Adobe Workfront Fusion 라이선스에 대한 자세한 내용은 [Adobe Workfro
    <td>응답이 완료된 시간.</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL이 (시작)에 제출됨]</td>
+   <td role="rowheader">[!UICONTROL 이 (시작)에 제출됨]</td>
    <td>아니요</td>
    <td>예</td>
    <td>작업이 제출되었을 때입니다. 지금은 작업이 완료된 시간이 아닙니다.</td>

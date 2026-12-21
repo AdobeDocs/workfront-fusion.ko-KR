@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d3bb4ef202fd92ab7663ad5c2816c70e8bab6685
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '7773'
-ht-degree: 89%
+source-wordcount: '7943'
+ht-degree: 87%
 ---
 # Adobe Workfront 모듈
 
@@ -82,15 +82,16 @@ Adobe Workfront Fusion Adobe Workfront 커넥터를 사용하여 Workfront 내�
 
 +++
 
-## Workfront를 Workfront Fusion에 연결
+## Workfront 연결 만들기 및 관리 {#connect-workfront-to-workfront-fusion}
 
-Workfront Fusion 모듈 내에서 직접 Workfront 계정에 대한 연결을 만들 수 있습니다.
+Workfront Fusion 모듈 내에서 직접 Workfront 계정에 대한 연결을 만들 수 있습니다. 연결을 만든 후 편집할 수 있습니다.
 
 새 연결 및 재인증한 연결은 Adobe 계정(Adobe IMS 또는 Experience Cloud 로그인)으로 로그인합니다. Workfront OAuth2 애플리케이션은 사용하지 않습니다.
 
 * [Adobe 계정을 사용하여 Workfront에 연결](#connect-to-workfront-using-your-adobe-account)
 * [기존 연결 재인증](#reauthorize-an-existing-connection)
 * [서버 간 연결을 사용하여 Workfront에 연결](#connect-to-workfront-using-a-server-to-server-connection)
+* [Workfront 연결 편집](#edit-a-workfront-connection)
 
 ### Adobe 계정을 사용하여 Workfront에 연결
 
@@ -211,6 +212,20 @@ Workfront Fusion 모듈 내에서 직접 Workfront 계정에 대한 연결을 �
 >
 >* OAuth 2.0의 Workfront API에 대한 연결은 더 이상 API 키에 사용하지 않습니다.
 >* Workfront 샌드박스 환경에 연결하려면 해당 환경에서 OAuth2 애플리케이션을 만든 다음 해당 애플리케이션에서 생성한 클라이언트 ID와 클라이언트 암호를 연결에 사용해야 합니다.
+
+### Workfront 연결 편집
+
+새 연결을 만들지 않고 기존 Workfront 연결의 설정을 변경할 수 있습니다. 시나리오에서는 동일한 연결을 계속 사용합니다.
+
+| 연결 유형 | 편집할 수 있는 필드 | 새 값 확인 방법 |
+| --- | --- | --- |
+| Adobe Workfront 인증 | 인스턴스 이름, 인스턴스 레인. 고급: 클라이언트 ID, 클라이언트 암호, 범위, 호스트 접두사, IMS 레인 | 새 설정으로 Adobe에 로그인할 수 있는 로그인 창을 엽니다. |
+| Adobe Workfront 서버 간 | 인스턴스 이름, 인스턴스 레인, 클라이언트 ID, 클라이언트 암호, 범위. 고급: 호스트 접두사, IMS 레인 | Adobe IMS에서 새 값을 사용하여 새 토큰을 요청합니다. 로그인 창이 열리지 않습니다. |
+| 약속 토큰 인증(oauth) | 클라이언트 ID, 클라이언트 암호 | 새 토큰을 새 값으로 바꿉니다. 로그인 창이 열리지 않습니다. |
+
+Adobe Workfront 연결 편집은 이 연결을 사용하는 모든 Workfront Planning 시나리오에도 적용됩니다.
+
+연결을 편집하는 단계는 연결 관리 문서에서 [연결 편집](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)을 참조하십시오.
 
 ## Workfront 모듈 및 해당 필드
 

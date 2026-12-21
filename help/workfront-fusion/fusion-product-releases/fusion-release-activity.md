@@ -23,9 +23,9 @@ feature_v2:
 subfeature_v2:
   - id: a29813d3-f0cc-4b60-9396-13b558370803
     internal-label: Product announcements
-source-git-commit: 3e8e8c5cc9f8459cabcd997245b5f2162baf8b98
+source-git-commit: 3314dd704a914d0e9beda98316997b1563dc1639
 workflow-type: tm+mt
-source-wordcount: '1721'
+source-wordcount: '1730'
 ht-degree: 79%
 ---
 # Adobe Workfront Fusion 릴리스 활동 개요
@@ -36,6 +36,7 @@ Adobe Workfront Fusion은 동일한 작업을 계속해서 반복하는 대신 �
 
 ### 2026년 12월
 
+* [Workfront Fusion 릴리스 활동: 2026년 12월 21일이 있는 주](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-21.md)
 * [Workfront Fusion 릴리스 활동: 2026년 12월 14일이 있는 주](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-14.md)
 * [Workfront Fusion 릴리스 활동: 2026년 12월 7일이 있는 주](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-7.md)
 

@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 76135cf3f4591ad9462c59ba780abd5fd492f8cf
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '4415'
+source-wordcount: '4612'
 ht-degree: 13%
 ---
 # Veeva Vault 모듈
@@ -71,9 +71,13 @@ Adobe Workfront Fusion 라이선스에 대한 자세한 내용은 [Adobe Workfro
 
 Veeva Vault 모듈을 사용하려면 Veeva Vault 계정이 있어야 합니다.
 
-## Veeva Vault를 Workfront Fusion에 연결
+## Veeva Vault 연결 제작 및 관리 {#connect-veeva-vault-to-workfront-fusion}
 
-Veeva Vault 모듈 내에서 직접 Veeva Vault 계정에 연결할 수 있습니다.
+Veeva Vault 모듈 내에서 직접 Veeva Vault 계정에 연결할 수 있습니다. 연결을 만든 후 편집할 수 있습니다.
+
+* [사용자 이름과 암호를 사용하여 Veeva Vault에 연결](#connect-to-veeva-vault-using-a-username-and-password)
+* [OAuth2 인증을 사용하여 Veeva Vault에 연결](#connect-to-veeva-vault-using-oauth2-authentication)
+* [Veeva Vault 연결 편집](#edit-a-veeva-vault-connection)
 
 연결을 만들 때 암호를 사용할지 또는 OAuth2 인증을 사용할지 여부를 선택할 수 있습니다. 두 가지 OAuth2 연결 유형이 있습니다. 하나는 클라이언트 자격 증명 권한 부여 유형을 사용하고 다른 하나는 인증 코드 권한 부여 유형을 사용합니다.
 
@@ -188,6 +192,22 @@ Veeva Vault에는 두 가지 OAuth2 연결 유형이 있습니다. 인증 요구
 
 1. 연결을 만들고 모듈로 돌아가려면 **[!UICONTROL 계속]**&#x200B;을 클릭합니다.
 
+
+### Veeva Vault 연결 편집
+
+새 연결을 만들지 않고 기존 Veeva Vault 연결의 설정을 변경할 수 있습니다. 시나리오에서는 동일한 연결을 계속 사용합니다.
+
+| 연결 유형 | 편집할 수 있는 필드 | 새 값 확인 방법 |
+| --- | --- | --- |
+| Veeva 사용자 이름 암호 | 사용자 이름, 암호, 자격 증명 모음 DNS | 새 값으로 자격 증명 모음에 로그인합니다. 로그인 창이 열리지 않습니다. |
+| Veeva Oauth 2 | 클라이언트 ID, 클라이언트 암호, 프로필 ID, 자격 증명 모음 DNS. 고급: 세션 만료 시간(분) | 새 값이 있는 새 세션을 요청합니다. 로그인 창이 열리지 않습니다. |
+| Veeva Oauth 2 (인증 코드) | 클라이언트 ID, 클라이언트 암호, 프로필 ID, 자격 증명 모음 DNS. 고급: 세션 만료 시간(분) | 새 설정으로 ID 공급자에 로그인할 수 있는 로그인 창을 엽니다. |
+
+>[!NOTE]
+>
+>편집 양식에서 Veeva 암호 및 Veeva 클라이언트 암호 필드는 항상 비어 있습니다. 다른 항목을 변경하더라도 다시 입력해야 합니다.
+
+연결을 편집하는 단계는 연결 관리 문서에서 [연결 편집](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)을 참조하십시오.
 
 ## Veeva Vault 모듈 및 해당 필드
 

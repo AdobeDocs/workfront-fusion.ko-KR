@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 82%
+source-wordcount: '914'
+ht-degree: 79%
 ---
 # Adobe Workfront Fusion 탐색
 
@@ -24,8 +24,8 @@ ht-degree: 82%
 
 | 영역 | 설명 | 자세한 내용은 다음 문서를 참조하십시오. |
 | --- | --- | --- |
-| 조직 개요 <br> ![조직 아이콘](assets/org-icon.png) | 여기에서 Fusion 조직에 대한 정보를 볼 수 있습니다. 이 조직에서 시나리오별로 수행된 작업 수와 활성 시나리오 목록을 볼 수 있습니다. 이 조직의 팀, 사용자 및 환경 목록도 볼 수 있습니다.<br>현재 선택된 조직이 이 아이콘 위에 표시됩니다. | [조직 및 팀](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
-| 인사이트 <br> ![인사이트 아이콘](assets/insights-icon.png) | 여기에서 가장 많이 실행 중인 시나리오, 지연이 발생하는 위치 및 작업자 풀의 작동 효율성과 같은 조직의 실행 지표 대시보드를 볼 수 있습니다. | [조직에 대한 인사이트 대시보드 보기](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| 인사이트 <br> ![인사이트 아이콘](assets/insights-icon.png) | 인사이트는 Workfront Fusion을 열 때 열리는 페이지입니다. 여기에서 가장 많이 실행 중인 시나리오, 지연이 발생하는 위치 및 작업자 풀의 작동 효율성과 같은 조직의 실행 지표 대시보드를 볼 수 있습니다. | [조직에 대한 인사이트 대시보드 보기](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| 조직 개요 <br> ![조직 아이콘](assets/org-icon.png) | 여기에서 Fusion 조직에 대한 정보를 볼 수 있습니다. 이 조직에서 시나리오별로 수행된 작업 수와 활성 시나리오 목록을 볼 수 있습니다. 이 조직의 팀, 사용자 및 환경 목록도 볼 수 있습니다.<br>현재 선택한 조직이 왼쪽 탐색 상단의 Insights 아이콘 위에 표시됩니다. | [조직 및 팀](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | 팀 개요  <br> ![팀 아이콘](assets/team-icon.png) | 여기에서 이 팀의 시나리오별로 수행된 작업 수 및 활성 시나리오 목록과 같은 Fusion 팀에 대한 정보를 볼 수 있습니다. 이 팀의 사용자들을 보고 관리할 수도 있습니다. 팀을 보는 중에 이 페이지 상단의 드롭다운에서 다른 팀을 선택할 수 있습니다.<br>현재 선택된 팀이 이 아이콘 위에 표시됩니다.<br>이 문서에 나열된 팀 개요나 팀 섹션을 보려면 먼저 팀을 만들어야 할 수도 있습니다. | [조직 및 팀](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | 시나리오  <br> ![시나리오 아이콘](assets/scenarios-icon.png) | Fusion의 시나리오는 자동화된 워크플로를 나타냅니다. 예를 들어, 한 시나리오는 들어오는 Workfront 요청을 모니터링하여 프로젝트로 변환할 수 있고, 다른 시나리오는 이미지를 생성하여 문서 공급자에게 업로드하고 Workfront에 승인 작업을 추가할 수 있습니다. Fusion의 대부분 작업은 시나리오를 구성하고 관리하는 것입니다. 시나리오 영역에서 팀의 시나리오 목록을 보고 구성하거나, 개별 시나리오를 선택하여 보거나 수정하거나, 새로운 시나리오를 만들 수 있습니다. | [시나리오 개요](/help/workfront-fusion/get-started-with-fusion/understand-fusion/scenario-overview.md) |
 | 템플릿  <br> ![템플릿 아이콘](assets/templates-icon.png) | 템플릿은 사용 사례에 맞게 구성할 수 있는 미리 빌드된 시나리오입니다. 여기에서 Workfront Fusion에서 제공하는 공개 시나리오와 팀에서 만든 템플릿을 볼 수 있습니다. | [템플릿 만들기 및 관리: 문서 색인](/help/workfront-fusion/create-and-manage-templates/create-manage-templates-toc.md) |

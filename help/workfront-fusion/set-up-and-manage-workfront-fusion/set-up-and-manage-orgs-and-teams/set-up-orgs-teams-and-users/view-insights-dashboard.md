@@ -11,14 +11,18 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '1977'
-ht-degree: 2%
+source-wordcount: '2127'
+ht-degree: 1%
 ---
 # 조직에 대한 인사이트 대시보드 보기
 
 Fusion Insights 대시보드를 사용하면 가장 많이 실행 중인 시나리오, 지연이 발생하는 위치 및 작업자 풀이 얼마나 효과적으로 작동하는지 빠르게 확인할 수 있습니다. 따라서 실행 볼륨, 대기열 길이, 풀 활용도 및 시나리오 수준의 성능을 실시간으로 파악할 수 있습니다.
+
+Insights는 Workfront Fusion의 기본 랜딩 페이지입니다. Workfront Fusion을 열면 Insights에 도달합니다. 왼쪽 탐색에서 다른 모든 영역에 계속 도달할 수 있습니다.
+
+<!-- BECKY CHECK ME: The request says Insights is the landing page for all Fusion users. The Access requirements table below says you must be a Workfront Fusion administrator for your organization. Confirm what access requirements should say now, and confirm that the widgets and the Performance widget access rules in this article are unchanged for users who are not administrators. -->
 
 ## 액세스 요구 사항
 
@@ -150,7 +154,7 @@ Fusion Insights 대시보드의 다음 영역에서 지표를 볼 수 있습니�
 
 1. Fusion의 왼쪽 탐색 메뉴에서 **인사이트**&#x200B;를 클릭합니다.
 
-   대시보드가 열립니다.
+   대시보드가 열립니다. Workfront Fusion을 열면 Insights가 자동으로 열립니다.
 
 1. 특정 시점에 대한 데이터를 보려면 대시보드 위로 마우스를 가져간 후 보려는 시점 위로 커서를 조정하십시오.
 
@@ -198,9 +202,21 @@ Insights 대시보드에 표시될 위젯과 순서를 선택할 수 있습니�
 
    파선 자리 표시자와 드롭 막대는 카드가 도착할 위치를 보여 줍니다.
 
-선택한 항목은 브라우저별로 저장됩니다. 이후 릴리스에 추가된 위젯은 패널에 자동으로 표시됩니다.
+이후 릴리스에 추가된 위젯은 패널에 자동으로 표시됩니다.
 
 위젯을 모두 제거하면 페이지에 &quot;이 페이지에 위젯 없음&quot; 메시지가 표시됩니다.
+
+### 배경 변경
+
+사용자 이름 뒤에 &quot;Adobe Workfront Fusion 시작&quot;이 표시되는 인사이트 대시보드의 맨 위에는 8개의 그라데이션 배경 중 하나를 사용할 수 있습니다.
+
+1. 왼쪽 탐색에서 **인사이트** ![인사이트 아이콘](assets/insights-icon.png)을 클릭합니다.
+1. 화면 오른쪽 상단의 **[!UICONTROL 사용자 지정]**&#x200B;을 클릭합니다.
+1. **[!UICONTROL 배경]** 섹션에서 원하는 배경에 대한 타일을 선택합니다.
+
+   배경이 즉시 변경됩니다.
+
+배경이 프로필에 저장되므로 여러 세션 및 장치에서 팔로우합니다. 각 사용자는 자신의 배경을 설정하며, 사용자가 선택하더라도 다른 사용자가 볼 수 있는 배경은 변경되지 않습니다.
 
 ## Insights 대시보드 새로 고침
 
@@ -213,9 +229,9 @@ Insights 대시보드에 표시될 위젯과 순서를 선택할 수 있습니�
 
 ## Insights 둘러보기
 
-인사이트 대시보드를 처음 열면 시작 대화 상자가 투어를 시작하거나 건너뛸 수 있는 옵션을 제공합니다.
+인사이트 대시보드를 처음 열면 시작 대화 상자가 투어를 시작하거나 건너뛸 수 있는 옵션을 제공합니다. 이제 Insights가 Workfront Fusion에서 열리는 첫 번째 페이지이므로 일반적으로 이 페이지가 처음 표시됩니다.
 
-둘러보기는 저장된 순서대로 각 위젯을 강조 표시하고, 제목 표시줄의 **[!UICONTROL 사용자 지정]** 단추 및 패널, **[!UICONTROL 새로 고침]** 단추 및 **[!UICONTROL 둘러보기 재생]** 단추를 강조 표시합니다.
+둘러보기는 저장된 순서로 각 위젯을 강조 표시하고 배경 타일, **[!UICONTROL 새로 고침]** 버튼 및 제목 표시줄의 **[!UICONTROL 둘러보기 재생]** 버튼을 비롯한 **[!UICONTROL 사용자 지정]** 버튼 및 패널을 표시합니다.
 
 언제든지 투어를 다시 시작하려면 제목 표시줄에서 투어 정보 아이콘 ![정보 아이콘](assets/insights-tour-information.png)을 클릭하세요.
 

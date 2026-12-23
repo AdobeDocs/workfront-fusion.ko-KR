@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 6baa067b8dd78044868c6fbb6a93365fb47cec84
+source-git-commit: 17e9a8162746f231b1751b34a50e705846812b36
 workflow-type: tm+mt
-source-wordcount: '557'
-ht-degree: 86%
+source-wordcount: '562'
+ht-degree: 85%
 ---
 # Fusion 애플리케이션 및 해당 모듈 참조: 문서 색인
 
@@ -69,6 +69,7 @@ Fusion은 Adobe의 많은 제품과 서비스에 커넥터를 제공합니다.
 * [Adobe I/O Events 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-io-events-modules.md)
 * [Adobe InDesign 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/indesign-modules.md)
 * [Adobe Journey Optimizer 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-journey-optimizer-modules.md)
+* [Adobe Journey Optimizer Mcp 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-journey-optimizer-mcp-modules.md)
 * [Adobe Lightroom 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-lightroom-modules.md)
 * [Adobe Marketo 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-marketo-modules.md)
 * [Adobe Marketo Engage 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-marketo-engage-mcp-module.md)

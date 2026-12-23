@@ -1,9 +1,9 @@
 ---
 name: fusion-doc-request
 description: 에서 Fusion 설명서 요청을 처리합니다. #fusion-documentation Slack template - update the relevant Fusion docs article(s) in this repo, then create a matching task in the Product Documentation Workfront project with the feature description and a formatted release note filled in on the custom form. Use when the user shares a Slack documentation-request thread/message for a Fusion feature, or says something like "please update and create a task" for one.
-source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
+source-git-commit: fbb9fcd2a18859005b6fa6740f28da95647e2dc8
 workflow-type: tm+mt
-source-wordcount: '1927'
+source-wordcount: '1992'
 ht-degree: 0%
 ---
 
@@ -61,6 +61,7 @@ Slack 링크가 지정된 경우 URL에서 `channel_id` 및 `message_ts`을(를)
     두 항목을 모두 명시적으로 확인하고 새 항목이 각 파일에서 가장 가까운 형제 문서와 동일한 중첩 수준에서 동일한 목록에 있는지 확인합니다. 다른 항목 위에 항목을 추가한다고 가정하지 마십시오.
 * 분기에서 문서 변경 내용을 커밋하지 않은 상태로 둡니다. 작업 중간에 &quot;완료&quot;하도록 요청하더라도 `git commit` 또는 `git add`을(를) 실행하지 마십시오. 사용자가 변경 내용을 검토한 후 커밋합니다.
 * 이 저장소의 기존 문서는 CRLF 라인 엔딩을 사용합니다. 하나를 편집할 때 CRLF를 유지합니다. `Edit` 도구가 CRLF 파일의 여러 줄 텍스트를 일치시키지 못할 수 있으므로 스크립트를 사용하여 변경(예: Python, 바이트 읽기 및 쓰기, `\n`을(를) `\r\n`(으)로 변환)하고 나중에 `git diff --ignore-cr-at-eol --stat`(으)로 의도한 줄만 변경되었는지 확인하십시오.
+* 테이블 행과 필드 설명을 모두 작성하여 독립적으로 작성하십시오. 독자는 나머지 문서를 읽을 수 없으므로 &quot;해당 자격 증명&quot;, &quot;위의&quot; 또는 &quot;앞에서 설명한 대로&quot;와 같은 참조를 사용하지 마십시오. &quot;Adobe Developer Console 서버 간 자격 증명&quot;과 같은 작업을 반복하거나 &quot;[섹션 이름](link)에 설명된 대로&quot; 링크를 사용하여 지정합니다.
 * 사용자가 연결 대화 상자와 같은 UI의 스크린샷을 공유하는 경우 이를 사용하여 정확한 레이블과 필드를 확인하고 열려 있는 `BECKY CHECK ME` 플래그를 확인합니다. 그것은 참고 자료일 뿐이며 기사 안에 들어가지 않는다.
 
 ## 4단계: Workfront 작업 만들기

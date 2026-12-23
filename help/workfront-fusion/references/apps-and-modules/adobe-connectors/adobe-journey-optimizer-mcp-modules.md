@@ -74,7 +74,7 @@ Adobe Journey Optimizer MCP 모듈을 사용하려면 다음이 필요합니다.
 
 자격 증명 만들기에 대한 자세한 내용은 다음을 참조하십시오.
 
-* [Adobe Journey Optimizer 첫 번째 API 호출](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/connect-systems/apis/first-api-call)
+* [Adobe Journey Optimizer 첫 번째 API 호출](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/connect-systems/apis/first-api-call)
 * [Adobe Journey Optimizer 인증 참조](https://developer.adobe.com/journey-optimizer-apis/references/authentication)
 
 ## Adobe Journey Optimizer MCP를 Workfront Fusion에 연결 {#connect-adobe-journey-optimizer-mcp-to-workfront-fusion}

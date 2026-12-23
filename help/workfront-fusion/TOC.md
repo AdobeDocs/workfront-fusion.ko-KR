@@ -3,9 +3,9 @@ user-guide-title: Adobe Workfront Fusion 설명서
 breadcrumb-title: Adobe Workfront Fusion
 user-guide-description: 문서, 튜토리얼 및 추가 리소스를 활용하여 조직에서 Adobe Workfront Fusion을 구현하고 효과적으로 사용하는 방법에 대해 알아봅니다.
 nudge: true
-source-git-commit: ba50e22992c373fd60e3c959cff1018d7fda3119
+source-git-commit: 681caf228a76d01244c3fde7a0cd24cf12c3dc80
 workflow-type: tm+mt
-source-wordcount: '2911'
+source-wordcount: '2917'
 ht-degree: 45%
 ---
 
@@ -424,6 +424,7 @@ ht-degree: 45%
       * [Adobe Campaign 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-campaign-classic-connector.md)
       * [Adobe Content Tagger 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/content-tagging-modules.md)
       * [Adobe Creative Cloud Libraries 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/creative-cloud-libraries-modules.md)
+      * [Adobe Customer Journey Analytics Mcp 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-customer-journey-analytics-mcp-modules.md)
       * [Adobe CX Enterprise Coworker 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-cx-coworker-modules.md)
       * [Adobe Experience Manager Assets 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/aem-assets-modules.md)
       * [Adobe Experience Manager Forms 모듈](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/aem-forms-modules.md)

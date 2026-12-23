@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: f9cdbcf936fc6b022f6513f47b9b377424731419
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '323'
-ht-degree: 32%
+source-wordcount: '315'
+ht-degree: 33%
 ---
 # 팀 보기 및 관리
 
@@ -72,7 +72,7 @@ ht-degree: 32%
 
 ## 팀 영역에서 팀 보기 및 관리
 
-1. 왼쪽 탐색 창에서 화면 왼쪽 상단의 **조직 개요**&#x200B;를 클릭합니다.
+1. 왼쪽 탐색에서 **조직 개요**&#x200B;를 클릭합니다.
 1. **팀** 탭을 선택합니다.
 
    팀 목록이 열립니다.

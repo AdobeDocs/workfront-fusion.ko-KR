@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '240'
-ht-degree: 41%
+source-wordcount: '232'
+ht-degree: 43%
 ---
 # 조직의 사용자 보기
 
@@ -58,7 +58,7 @@ ht-degree: 41%
 
 ## 사용자 영역에서 사용자 보기
 
-1. 왼쪽 탐색 창에서 화면 왼쪽 상단의 **조직 개요**&#x200B;를 클릭합니다.
+1. 왼쪽 탐색에서 **조직 개요**&#x200B;를 클릭합니다.
 1. **사용자** 탭을 선택합니다.
 
    사용자 목록이 열립니다.
